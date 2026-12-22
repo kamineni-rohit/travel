@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Salt &amp; Sandstone: Zion and Bryce Christmas, Dec 24–28</title>
+<meta name="claude:search" content="A five-day winter trip plan for three friends: Christmas in Zion and Bryce Canyon from Salt Lake City. It opens with a verdict on the route and how it compares with four other shapes, then a hand-drawn route map, paced day-by-day plans whose stops expand to photos, what-to-expect notes and official links, lodging shortlists with scarce rooms flagged, a cost calculator, a checklist and packing list. Like a travel itinerary or road-trip planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1F3; --surface:#FFFFFF; --surface-2:#F4F6F8; --ink:#17202A; --muted:#55606B; --line:#D5DCE2;
+  --rock:#B4472A; --ember:#C9611C; --gold:#A87A10; --spruce:#2E5245; --lake:#2C6A92; --road:#9AA3AA; --snow:#FFFFFF; --land:#E7DED3; --water:#BCD3E2;
+  --shadow:0 1px 0 rgba(23,32,42,.06), 0 8px 24px -12px rgba(23,32,42,.18);
+  --display:"Barlow Condensed","Arial Narrow","Roboto Condensed",system-ui,sans-serif;
+  --body:"Barlow","Segoe UI",system-ui,-apple-system,sans-serif;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F151B; --surface:#161F27; --surface-2:#1B2630; --ink:#E4EAEF; --muted:#9AA7B2; --line:#2A3742;
+    --rock:#E8724F; --ember:#EE8A45; --gold:#E2B045; --spruce:#86B8A2; --lake:#74AEDB; --road:#5D6A74; --land:#2A2622; --water:#22394A;
+    --shadow:0 1px 0 rgba(0,0,0,.3), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F151B; --surface:#161F27; --surface-2:#1B2630; --ink:#E4EAEF; --muted:#9AA7B2; --line:#2A3742;
+  --rock:#E8724F; --ember:#EE8A45; --gold:#E2B045; --spruce:#86B8A2; --lake:#74AEDB; --road:#5D6A74; --land:#2A2622; --water:#22394A;
+  --shadow:0 1px 0 rgba(0,0,0,.3), 0 10px 28px -14px rgba(0,0,0,.7);
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;overflow-x:clip}
+a{color:var(--lake)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2.5px solid var(--lake);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+@media (max-width:560px){.wrap{padding:0 16px}}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:.005em;margin:0;line-height:1.05}
+h2{font-size:clamp(32px,4.2vw,46px)}
+h3{font-size:22px}
+p{margin:0}
+.muted{color:var(--muted)}
+.small{font-size:14.5px}
+ul{margin:0;padding-left:18px}
+li{margin:4px 0}
+
+/* HERO */
+.hero{padding:24px 0 8px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;color:var(--muted)}
+.theme-btn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;cursor:pointer;font-size:14px;min-height:40px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:center;margin-top:10px}
+@media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(50px,8.6vw,104px);font-weight:700;letter-spacing:-.01em;line-height:.95}
+.hero h1 span{color:var(--rock)}
+.lede{font-size:clamp(17px,2vw,20px);max-width:56ch;margin-top:14px}
+.status{margin-top:18px;display:inline-flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;box-shadow:var(--shadow);font-weight:500}
+.status .dot{width:10px;height:10px;border-radius:50%;background:var(--gold);flex:none}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.fact{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:15px}
+.fact b{font-family:var(--display);font-size:21px;font-weight:600;margin-right:4px}
+.mapcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:var(--shadow);width:100%;max-width:470px;justify-self:center}
+#map{display:block;width:100%;height:auto}
+#map .land{fill:var(--land)}
+#map .water{fill:var(--water)}
+#map .plat{fill:color-mix(in srgb,var(--rock) 16%,var(--land))}
+#map .hatch{stroke:color-mix(in srgb,var(--rock) 22%,transparent);stroke-width:1.2}
+#map .contour{fill:none;stroke:color-mix(in srgb,var(--rock) 35%,var(--land));stroke-width:1.2}
+#map .mtn{fill:color-mix(in srgb,var(--ink) 16%,var(--land))}
+#map .mtn.sh{fill:color-mix(in srgb,var(--ink) 30%,var(--land))}
+#map .mtn.far{fill:color-mix(in srgb,var(--ink) 10%,var(--land))}
+#map .mtn.far.sh{fill:color-mix(in srgb,var(--ink) 20%,var(--land))}
+#map .road{fill:none;stroke:var(--road);stroke-width:2;stroke-linecap:round;opacity:.7}
+#map .case{fill:none;stroke:var(--surface);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+#map .ln{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+#map .d25{stroke:var(--rock)}#map .d26{stroke:var(--ember);stroke-width:5}#map .d27{stroke:var(--lake)}#map .d28{stroke:var(--spruce);stroke-width:3;stroke-dasharray:1 6}
+#map .optb{fill:none;stroke:var(--muted);stroke-width:2.5;stroke-dasharray:6 6;stroke-linecap:round}
+#map .ridge{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:2 3}
+#map .nd{fill:var(--surface);stroke:var(--ink);stroke-width:2.5}
+#map .nd.sm{stroke:var(--muted);stroke-width:2}
+#map .nd.key{fill:var(--rock);stroke:var(--surface);stroke-width:3}
+#map .nd.opt{fill:var(--surface);stroke:var(--muted);stroke-width:2;stroke-dasharray:3 2}
+#map .stay circle{stroke:var(--surface);stroke-width:3}
+#map .house{fill:var(--surface)}
+#map .nac{fill:var(--surface);stroke:var(--line);stroke-width:1.5}
+#map .nap{fill:var(--ink)}
+#map .nat{font:700 14px var(--display);fill:var(--ink)}
+#map text{font-family:var(--body)}
+#map .lbl{font-size:16px;font-weight:600;fill:var(--ink)}
+#map .lbl.sm{font-size:15.5px;font-weight:500;fill:var(--muted)}
+#map .lbl.it{font-style:italic}
+#map .lbl.dim{fill:var(--muted)}
+#map .halo{stroke:var(--land);stroke-width:4px;paint-order:stroke;stroke-linejoin:round}
+#map .pt{font-size:14px;font-weight:500;fill:var(--surface)}
+#map .pt.b{font-weight:700}
+@media (min-width:640px){#map .lbl{font-size:14px}#map .lbl.sm{font-size:13px}#map .pt{font-size:12.5px}}
+.maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--muted);padding:8px 6px 2px}
+.maplegend span{display:inline-flex;align-items:center;gap:6px}
+.maplegend .pin{width:16px;height:16px;flex:none}
+.mapnote{font-size:13.5px;color:var(--muted);padding:4px 6px 0}
+.maplink{margin:10px 6px 4px;justify-content:center;width:calc(100% - 12px)}
+.sw{width:18px;height:0;border-top:3px solid;display:inline-block}
+
+/* NAV */
+nav.jump{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px);margin-top:20px}
+nav.jump .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav.jump .wrap::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;text-decoration:none;color:var(--ink);font-family:var(--display);font-size:18px;font-weight:600;padding:8px 12px;border-radius:8px;white-space:nowrap}
+nav.jump a:hover{background:var(--surface)}
+nav.jump a.on{background:var(--ink);color:var(--bg)}
+
+section{padding:46px 0 10px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.sec-head p{max-width:64ch}
+
+/* PANELS & CARDS */
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.panel h3{margin-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.swap{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.swap .if{font-family:var(--display);font-size:21px;font-weight:600;line-height:1.15;margin-top:8px}
+.swap .then{margin-top:8px;font-size:15.5px}
+.swap .then li{margin:3px 0}
+.swap .cost{margin-top:10px;font-size:14px;color:var(--muted)}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted)}
+.tag.done{color:var(--spruce);border-color:color-mix(in srgb,var(--spruce) 45%,transparent);background:color-mix(in srgb,var(--spruce) 10%,var(--surface))}
+.tag.book{color:var(--rock);border-color:color-mix(in srgb,var(--rock) 40%,transparent)}
+.tag.ver{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+.tag.opt{color:var(--lake);border-color:color-mix(in srgb,var(--lake) 40%,transparent)}
+.tag.sun{color:var(--ember);border-color:color-mix(in srgb,var(--ember) 40%,transparent)}
+.note{margin-top:12px;font-size:15px;padding:12px 14px;border-left:3px solid var(--gold);background:var(--surface-2);border-radius:0 10px 10px 0}
+.note.warn{border-left-color:var(--rock)}
+.note.go{border-left-color:var(--spruce)}
+.big{font-family:var(--display);font-size:clamp(40px,6vw,56px);font-weight:700;line-height:1}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15.5px;margin-top:8px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;font-weight:500}
+
+/* bars (flight options, scenarios) */
+.bars{display:grid;gap:12px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 72px;gap:4px 12px;align-items:center;font-size:15px}
+.bar .lab b{font-weight:600}
+.bar .lab span{display:block;color:var(--muted);font-size:14px}
+.bar .v{font-family:var(--display);font-weight:600;font-size:21px;text-align:right}
+.bar .track{grid-column:1/-1;height:10px;background:var(--surface-2);border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.bar .fill{height:100%;border-radius:6px;background:var(--lake)}
+.bar.hl .fill{background:var(--rock)}
+
+/* CONDITIONS */
+.wx-day{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.wx-row{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.wx-row .d{font-family:var(--display);font-size:18px;font-weight:600}
+.wx-row .t{font-family:var(--display);font-size:22px;font-weight:600;text-align:right;white-space:nowrap}
+.wx-row .t small{font-size:15px;color:var(--muted);font-weight:500}
+.wx-row .n{font-size:15px}
+.wx-row .n.snow{color:var(--lake);font-weight:600}
+.wx-row.na .n,.wx-row.na .t{color:var(--muted)}
+.sunrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:6px}
+@media (max-width:620px){.sunrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sun{background:var(--surface-2);border-radius:10px;padding:10px}
+.sun b{display:block;font-family:var(--display);font-size:21px;font-weight:600;line-height:1.15}
+.sun span{font-size:13.5px;color:var(--muted)}
+.rule{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15.5px}
+.rule .ic{font-family:var(--display);font-weight:700;font-size:22px;line-height:1;color:var(--rock)}
+.rule.ok .ic{color:var(--spruce)}
+
+/* DAYS */
+.daynav{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
+.daynav a{text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.daynav a:hover{border-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:9px 14px;border:1px solid var(--line);background:var(--surface-2);text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;min-height:44px}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.day{margin-top:34px;padding-top:6px}
+.dayhead{display:flex;gap:14px 18px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:6px}
+.daybadge{font-family:var(--display);font-size:18px;font-weight:600;color:var(--rock)}
+.dayhead h3{font-size:clamp(28px,3.6vw,38px)}
+.daystats{display:flex;gap:8px;flex-wrap:wrap}
+.dayline{font-size:15.5px;color:var(--muted);margin-top:6px;max-width:80ch}
+.tl{position:relative;margin-top:12px}
+.row{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;position:relative}
+@media (max-width:560px){.row,.leg{grid-template-columns:62px minmax(0,1fr)!important;gap:10px!important}}
+.time{font-family:var(--display);font-weight:600;font-size:21px;text-align:right;padding-top:14px;line-height:1.1}
+.time small{display:block;font-size:13.5px;color:var(--muted);font-weight:500}
+@media (max-width:560px){.time{font-size:18px}}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);margin:6px 0;overflow:hidden;border-left:5px solid var(--c,var(--spruce))}
+.thead{all:unset;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:14px 16px;cursor:pointer;box-sizing:border-box}
+.thead:focus-visible{outline:2.5px solid var(--lake);outline-offset:-3px;border-radius:12px}
+.ttitle{font-family:var(--display);font-size:23px;font-weight:600;line-height:1.1}
+.tsub{font-size:15px;color:var(--muted);margin-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chev{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);transition:transform .2s ease}
+.tile[data-open="true"] .chev{transform:rotate(180deg)}
+.tbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .2s ease}
+.tile[data-open="true"] .tbody{grid-template-rows:1fr}
+.tbody>div{overflow:hidden}
+.tin{border-top:1px dashed var(--line);margin:0 16px;padding:14px 0 16px}
+.why-line{font-size:16px;margin-bottom:12px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 22px}
+@media (max-width:700px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+.dblock h4{font-family:var(--display);font-size:17px;font-weight:600;margin:0 0 4px;color:var(--muted)}
+.dblock li{margin:3px 0;font-size:15.5px}
+.dblock.warn h4{color:var(--rock)}
+.dblock.alt h4{color:var(--lake)}
+.leg{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px}
+.leg .line{border-left:2px dashed var(--road);margin-left:22px;padding:6px 0 6px 16px;font-size:14.5px;color:var(--muted)}
+.leg .line b{color:var(--ink);font-weight:600}
+.planb{margin-top:14px;background:color-mix(in srgb,var(--lake) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--lake) 30%,var(--line));border-radius:14px;padding:14px 16px}
+.planb h4{font-family:var(--display);font-size:20px;font-weight:600;margin:0 0 6px;color:var(--lake)}
+.planb li{font-size:15.5px}
+.night{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:15.5px}
+.night b{font-family:var(--display);font-size:19px}
+
+/* STAY */
+.stay-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin-bottom:16px}
+@media (max-width:860px){.stay-top{grid-template-columns:minmax(0,1fr)}}
+.pick{font-family:var(--display);font-size:clamp(28px,3.6vw,36px);font-weight:700;line-height:1.05;margin:4px 0 8px}
+.abnb{display:grid;gap:12px}
+.ab{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px}
+@media (max-width:560px){.ab{grid-template-columns:36px minmax(0,1fr);padding:14px;gap:10px}}
+.ab .rk{font-family:var(--display);font-size:44px;font-weight:700;line-height:1;color:var(--muted)}
+.ab.top{border:2px solid var(--spruce)}
+.ab.top .rk{color:var(--spruce)}
+.ab h3{font-size:24px}
+.ab .meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{font-size:13.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line)}
+.chip.star{color:var(--gold)}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 20px;margin-top:8px}
+@media (max-width:700px){.pc{grid-template-columns:minmax(0,1fr)}}
+.pc h4{font-family:var(--display);font-size:16px;margin:0 0 2px;color:var(--spruce)}
+.pc .con h4{color:var(--rock)}
+.pc ul{font-size:15px}
+.verdict{margin-top:10px;font-size:15px;padding:8px 12px;background:var(--surface-2);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);border-top:0}
+td.n,th.n{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}
+
+/* COSTS */
+.cost-grid{display:grid;grid-template-columns:320px minmax(0,1fr);gap:16px}
+@media (max-width:820px){.cost-grid{grid-template-columns:minmax(0,1fr)}}
+.field{display:grid;gap:4px;margin-bottom:12px}
+.field label{font-size:14.5px;color:var(--muted);font-weight:500}
+.field input,.field select{font-size:16px;padding:10px 11px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);width:100%;min-height:44px}
+.cbx{display:flex;gap:10px;align-items:center;font-size:15.5px;min-height:44px;cursor:pointer}
+.cbx input{width:20px;height:20px;accent-color:var(--rock)}
+.crow{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:4px 8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15.5px}
+.crow .amt{text-align:right;font-weight:600}
+.crow small{display:block;color:var(--muted);font-size:13.5px}
+.cbar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--surface-2);overflow:hidden}
+.cbar div{height:100%;background:var(--rock)}
+
+/* CHECKLIST */
+.check-groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.cg h3{font-size:20px;margin-bottom:2px}
+.cg .due{font-size:14px;color:var(--rock);font-weight:600;margin-bottom:6px}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer;font-size:15.5px}
+.ck input{width:20px;height:20px;margin-top:2px;accent-color:var(--spruce);flex:none}
+.ck.done span{text-decoration:line-through;color:var(--muted)}
+.progress{height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden;margin-top:8px;border:1px solid var(--line);max-width:420px}
+.progress div{height:100%;background:var(--spruce);transition:width .2s}
+
+footer{padding:40px 0 60px;font-size:14.5px;color:var(--muted)}
+footer h3{color:var(--ink);margin:18px 0 6px}
+footer li{margin:4px 0}
+
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td.n{text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}}
+
+/* RHYTHM + TRADEOFFS (v3) */
+.rhythm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+@media (max-width:860px){.rhythm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.rhythm{grid-template-columns:minmax(0,1fr)}}
+.rh{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14.5px;line-height:1.4}
+.rh b{display:block;font-family:var(--display);font-size:15px;font-weight:600;color:var(--muted);margin-bottom:2px}
+.rh.anchor{border-color:color-mix(in srgb,var(--rock) 45%,var(--line))}
+.rh.anchor b{color:var(--rock)}
+.rh.slack b{color:var(--spruce)}
+.rh.drop b{color:var(--lake)}
+.thead:disabled{cursor:default}
+.tcards{display:grid;gap:14px}
+.tcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.thd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.opts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media (max-width:760px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opt{background:var(--surface-2);border-radius:12px;padding:12px 14px}
+.opt h4{font-family:var(--display);font-size:18px;font-weight:600;margin:0 0 6px;line-height:1.15}
+.opt li{font-size:15px}
+
+/* ROUND 4: tile media */
+.tmedia{display:grid;grid-template-columns:minmax(0,1fr);gap:14px 20px}
+@media (min-width:760px){.tmedia.has-ph{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.ph{margin:0}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--surface-2)}
+.ph figcaption{font-size:13px;line-height:1.4;color:var(--muted);margin-top:6px}
+.ph figcaption a{color:inherit}
+.ph.none{aspect-ratio:4/3;border:1.5px dashed var(--line);border-radius:12px;display:grid;place-items:center;text-align:center;padding:18px;font-size:14.5px;color:var(--muted);background:var(--surface-2)}
+.exp{font-size:16px;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.exp b{font-family:var(--display);font-weight:600;font-size:17px;color:var(--rock)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn.lk{font-size:14.5px;padding:8px 12px}
+.night .staylink{white-space:nowrap;margin-left:6px;font-weight:600}
+.sec-sub{margin:26px 0 4px}
+.staytiles{display:grid;gap:2px}
+.stayk{margin:0 0 12px}
+.rule.defer{grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:520px){.rule.defer{grid-template-columns:minmax(0,112px) minmax(0,1fr);gap:12px}.dph .tag{top:6px;left:6px;font-size:12px}}
+.dph{margin:0;position:relative}
+.dph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;filter:saturate(.75)}
+.dph .tag{position:absolute;top:8px;left:8px;background:var(--surface)}
+.dph figcaption{font-size:13px;line-height:1.35;color:var(--muted);margin-top:4px}
+.dph figcaption a{color:inherit}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topline">
+      <span>Thu Dec 24 – Mon Dec 28, 2026 · Rohit, Lakshmi, Vaishu · re-planned Mon Dec 21</span>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme">Theme</button>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Salt &amp; <span>Sandstone</span></h1>
+        <p class="lede">Christmas in Zion, then Bryce. Up Zion Canyon in our own car before sunset on Christmas Day, a slow shuttle morning on the 26th, and the whole of the 27th at Bryce, below the rim and on it. One big thing a day, and every day says what to drop first.</p>
+        <div class="status"><span class="dot" aria-hidden="true"></span><span>Booked: Rohit's flights, Vaishu's flight in, and the Avis AWD SUV. Book next: Christmas night in Springdale, where the best-value room had 2 left on Dec 21. Still open: all lodging, a Christmas dinner table, and Vaishu's return.</span></div>
+        <div class="facts">
+          <div class="fact"><b>3</b>adults</div>
+          <div class="fact"><b>4</b>nights</div>
+          <div class="fact"><b>~720</b>miles, one rental car</div>
+          <div class="fact"><b>2</b>parks: Zion and Bryce</div>
+          <div class="fact"><b>10:00</b>AM: latest exit on Dec 28</div>
+        </div>
+      </div>
+      <figure class="mapcard" style="margin:0">
+        <svg id="map" viewBox="0 0 400 650" role="img" aria-labelledby="mapTitle mapDesc">
+<title id="mapTitle">Route map: Salt Lake City to Zion, then Bryce Canyon, and back</title>
+<desc id="mapDesc">Schematic, not to scale. Dec 25: from the Salt Lake City airport south on I-15 to Springdale, plan 5 h 50 on the road plus a 90-minute picnic, then up Zion Canyon in our own car. Dec 26: the Zion shuttle, then east through the Zion-Mount Carmel tunnel, lunch at Cordwood, and US-89 to Ruby's Inn, plan about 2 h 25 of driving. Dec 27: Bryce all day, 10 minutes from Ruby's to the rim. Dec 28: Ruby's Inn over UT-20 and I-15 to the airport, plan 5 h 05, leaving by 10:00 AM. Scenic Byway 12 east of Bryce is dashed: traded away on this trip.</desc>
+<defs>
+ <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" class="hatch"/></pattern>
+</defs>
+<rect class="land" x="0" y="0" width="400" height="650" rx="12"/>
+<path class="water" d="M22 30 C46 16 92 20 112 38 C128 52 124 70 108 76 C92 82 82 70 66 74 C50 78 34 70 26 58 C20 48 16 36 22 30 Z"/><path class="plat" d="M276 428 C286 412 310 418 326 420 C342 424 346 446 342 468 C338 494 326 512 304 512 C282 512 268 494 268 470 C266 452 268 438 276 428 Z"/><path class="contour" d="M284 438 C294 426 318 430 328 440 C334 456 330 482 318 494 C304 502 284 496 280 476 C278 460 278 446 284 438 Z"/>
+<path class="hatchfill" d="M276 428 C286 412 310 418 326 420 C342 424 346 446 342 468 C338 494 326 512 304 512 C282 512 268 494 268 470 C266 452 268 438 276 428 Z" style="fill:url(#hatch)"/>
+<path class="mtn" d="M281.8 146.0 L298.0 126.2 L314.2 146.0 Z"/><path class="mtn sh" d="M298.0 126.2 L314.2 146.0 L302.1 146.0 Z"/><path class="mtn" d="M303.3 152.0 L324.0 126.7 L344.7 152.0 Z"/><path class="mtn sh" d="M324.0 126.7 L344.7 152.0 L329.2 152.0 Z"/><path class="mtn" d="M337.6 144.0 L352.0 126.4 L366.4 144.0 Z"/><path class="mtn sh" d="M352.0 126.4 L366.4 144.0 L355.6 144.0 Z"/><path class="mtn far" d="M71.4 470.0 L84.0 454.6 L96.6 470.0 Z"/><path class="mtn far sh" d="M84.0 454.6 L96.6 470.0 L87.2 470.0 Z"/><path class="mtn far" d="M139.6 474.0 L154.0 456.4 L168.4 474.0 Z"/><path class="mtn far sh" d="M154.0 456.4 L168.4 474.0 L157.6 474.0 Z"/><path class="mtn far" d="M175.2 334.0 L186.0 320.8 L196.8 334.0 Z"/><path class="mtn far sh" d="M186.0 320.8 L196.8 334.0 L188.7 334.0 Z"/>
+<path class="optb" d="M308.0 408.0 L310.7 408.9 L314.1 410.4 L318.3 412.2 L322.9 414.2 L327.9 416.2 L333.0 418.1 L338.1 419.5 L343.1 420.5 L347.8 420.7 L352.0 420.0 L356.0 418.2 L360.0 415.3 L364.0 411.6 L368.0 407.3 L371.8 402.8 L375.3 398.1 L378.6 393.7 L381.5 389.7 L384.0 386.4 L386.0 384.0"/>
+<path class="case" d="M172.6 68.2 L174.0 70.2 L175.8 72.8 L177.8 75.9 L180.1 79.3 L182.6 82.9 L185.3 86.8 L188.1 90.7 L190.9 94.6 L193.7 98.4 L196.5 102.0 L199.4 105.3 L202.8 108.6 L206.5 112.0 L210.5 115.5 L214.4 119.0 L218.3 122.7 L221.8 126.5 L224.9 130.4 L227.4 134.7 L229.1 139.2 L229.9 143.7 L230.0 148.2 L229.6 152.8 L228.6 157.3 L227.3 161.9 L225.6 166.5 L223.7 171.1 L221.5 175.8 L219.2 180.6 L216.9 185.5 L214.2 190.5 L211.1 195.7 L207.7 200.9 L204.0 206.1 L200.2 211.5 L196.3 216.9 L192.3 222.5 L188.3 228.1 L184.5 233.8 L180.7 239.7 L176.9 245.9 L172.8 252.7 L168.5 259.7 L164.3 266.9 L160.0 274.1 L155.9 281.2 L152.1 288.0 L148.5 294.4 L145.4 300.3 L142.9 305.4 L141.2 309.4 L140.2 312.6 L139.8 315.1 L139.7 317.3 L139.7 319.5 L139.7 321.9 L139.4 324.7 L138.6 327.8 L137.1 331.4 L134.7 335.7 L131.5 340.6 L127.4 345.9 L122.8 351.7 L117.8 357.7 L112.6 363.9 L107.2 370.2 L102.0 376.5 L97.0 382.6 L92.5 388.4 L88.6 393.8 L85.1 399.0 L81.8 404.1 L78.6 409.0 L75.7 413.8 L72.9 418.4 L70.4 423.0 L68.2 427.6 L66.2 432.0 L64.5 436.5 L63.1 440.9 L61.8 445.4 L60.8 449.9 L59.9 454.4 L59.2 458.8 L58.8 463.2 L58.8 467.3 L59.1 471.4 L59.9 475.2 L61.1 478.9 L62.7 482.3 L65.2 485.7 L68.8 489.3 L73.3 492.9 L78.3 496.6 L83.7 500.0 L89.1 503.3 L94.3 506.4 L98.9 509.1 L102.9 511.4 L105.8 513.3"/><path class="case" d="M307.2 411.1 L305.4 410.6 L303.2 409.9 L300.6 409.1 L297.8 408.2 L294.8 407.3 L291.6 406.5 L288.5 405.8 L285.5 405.3 L282.8 405.1 L280.5 405.2 L278.3 405.7 L275.9 406.9 L273.3 408.5 L270.5 410.5 L267.6 412.6 L264.8 414.6 L261.9 416.4 L258.9 417.6 L255.5 417.9 L252.0 416.5 L249.7 413.7 L248.4 410.3 L247.5 406.4 L246.9 402.1 L246.4 397.6 L246.0 392.9 L245.5 388.3 L244.9 384.1 L244.1 380.3 L243.0 377.2 L241.7 374.4 L240.3 371.6 L238.9 369.0 L237.4 366.6 L235.7 364.3 L233.9 362.2 L232.0 360.2 L229.7 358.3 L227.3 356.5 L224.4 354.8 L221.3 353.2 L217.7 351.7 L213.8 350.4 L209.6 349.1 L205.1 348.0 L200.5 346.9 L195.8 345.9 L191.0 345.0 L186.2 344.0 L181.5 343.2 L176.6 342.4 L171.2 342.0 L165.5 341.7 L159.5 341.5 L153.6 341.3 L147.9 341.0 L142.5 340.6 L137.7 339.8 L133.5 338.5 L130.0 336.5 L127.7 333.9 L126.3 330.9 L126.0 327.8 L126.5 324.7 L127.5 321.6 L129.0 318.4 L130.7 314.9 L132.7 311.2 L134.9 307.1 L137.1 302.6 L139.7 297.3 L142.9 291.4 L146.5 284.9 L150.4 278.0 L154.5 270.9 L158.8 263.6 L163.1 256.4 L167.3 249.4 L171.4 242.6 L175.3 236.3 L179.1 230.3 L183.1 224.5 L187.1 218.7 L191.1 213.2 L195.0 207.8 L198.8 202.5 L202.4 197.3 L205.7 192.3 L208.6 187.4 L211.1 182.5 L213.5 177.8 L215.7 173.1 L217.8 168.5 L219.7 164.1 L221.2 159.9 L222.4 155.8 L223.2 151.8 L223.6 148.0 L223.5 144.3 L222.9 140.8 L221.7 137.5 L219.7 134.1 L217.0 130.6 L213.7 127.2 L210.1 123.7 L206.2 120.3 L202.3 116.8 L198.4 113.3 L194.8 109.7 L191.5 106.0 L188.6 102.3 L185.7 98.4 L182.8 94.4 L180.0 90.5 L177.4 86.6 L174.8 82.9 L172.5 79.4 L170.5 76.4 L168.7 73.8 L167.4 71.8"/><path class="case" d="M104.9 519.1 L107.0 518.5 L109.7 517.6 L112.8 516.5 L116.2 515.4 L119.9 514.2 L123.7 513.1 L127.5 512.2 L131.2 511.5 L134.7 511.1 L137.7 511.2 L140.6 511.6 L143.5 512.4 L146.4 513.5 L149.4 514.9 L152.4 516.5 L155.5 518.1 L158.6 519.9 L161.9 521.7 L165.3 523.4 L168.7 524.9 L172.0 526.5 L175.5 528.5 L179.1 530.7 L182.9 533.1 L186.8 535.4 L190.8 537.5 L194.8 539.1 L199.0 540.1 L203.2 540.1 L207.4 538.9 L211.1 536.4 L214.5 532.9 L217.6 528.8 L220.5 524.1 L223.2 519.0 L225.8 513.6 L228.3 508.2 L230.7 502.9 L232.9 497.9 L234.9 493.3 L236.9 488.9 L238.6 484.5 L240.3 480.1 L241.8 475.8 L243.2 471.5 L244.5 467.2 L245.7 463.0 L246.9 458.8 L248.0 454.8 L249.1 450.8 L250.1 446.7 L250.9 442.5 L251.4 438.4 L251.9 434.4 L252.4 430.6 L252.9 426.9 L253.6 423.6 L254.4 420.6 L255.4 418.0 L256.6 415.8 L258.2 414.0 L260.0 412.3 L262.1 410.8 L264.5 409.5 L266.9 408.3 L269.6 407.4 L272.3 406.6 L275.0 406.0 L277.7 405.5 L280.3 405.2 L282.8 405.1 L285.5 405.3 L288.5 405.8 L291.6 406.5 L294.8 407.3 L297.8 408.2 L300.6 409.1 L303.2 409.9 L305.4 410.6 L307.2 411.1"/><path class="case" d="M104.0 516.0 L105.0 514.4 L106.5 512.4 L108.3 510.0 L110.2 507.3 L112.2 504.4 L114.3 501.3 L116.2 498.0 L117.8 494.7 L119.1 491.3 L120.0 488.0 L120.4 484.4 L120.4 480.4 L120.1 476.1 L119.6 471.7 L119.0 467.2 L118.3 462.9 L117.5 458.9 L116.9 455.3 L116.3 452.3 L116.0 450.0"/><path class="case" d="M308.0 408.0 L308.4 411.2 L308.9 415.6 L309.5 420.9 L310.3 426.8 L311.0 433.0 L311.7 439.2 L312.5 445.1 L313.1 450.4 L313.6 454.8 L314.0 458.0"/>
+<path class="ln d25" d="M172.6 68.2 L174.0 70.2 L175.8 72.8 L177.8 75.9 L180.1 79.3 L182.6 82.9 L185.3 86.8 L188.1 90.7 L190.9 94.6 L193.7 98.4 L196.5 102.0 L199.4 105.3 L202.8 108.6 L206.5 112.0 L210.5 115.5 L214.4 119.0 L218.3 122.7 L221.8 126.5 L224.9 130.4 L227.4 134.7 L229.1 139.2 L229.9 143.7 L230.0 148.2 L229.6 152.8 L228.6 157.3 L227.3 161.9 L225.6 166.5 L223.7 171.1 L221.5 175.8 L219.2 180.6 L216.9 185.5 L214.2 190.5 L211.1 195.7 L207.7 200.9 L204.0 206.1 L200.2 211.5 L196.3 216.9 L192.3 222.5 L188.3 228.1 L184.5 233.8 L180.7 239.7 L176.9 245.9 L172.8 252.7 L168.5 259.7 L164.3 266.9 L160.0 274.1 L155.9 281.2 L152.1 288.0 L148.5 294.4 L145.4 300.3 L142.9 305.4 L141.2 309.4 L140.2 312.6 L139.8 315.1 L139.7 317.3 L139.7 319.5 L139.7 321.9 L139.4 324.7 L138.6 327.8 L137.1 331.4 L134.7 335.7 L131.5 340.6 L127.4 345.9 L122.8 351.7 L117.8 357.7 L112.6 363.9 L107.2 370.2 L102.0 376.5 L97.0 382.6 L92.5 388.4 L88.6 393.8 L85.1 399.0 L81.8 404.1 L78.6 409.0 L75.7 413.8 L72.9 418.4 L70.4 423.0 L68.2 427.6 L66.2 432.0 L64.5 436.5 L63.1 440.9 L61.8 445.4 L60.8 449.9 L59.9 454.4 L59.2 458.8 L58.8 463.2 L58.8 467.3 L59.1 471.4 L59.9 475.2 L61.1 478.9 L62.7 482.3 L65.2 485.7 L68.8 489.3 L73.3 492.9 L78.3 496.6 L83.7 500.0 L89.1 503.3 L94.3 506.4 L98.9 509.1 L102.9 511.4 L105.8 513.3"/><path class="ln d25" d="M104.0 516.0 L105.0 514.4 L106.5 512.4 L108.3 510.0 L110.2 507.3 L112.2 504.4 L114.3 501.3 L116.2 498.0 L117.8 494.7 L119.1 491.3 L120.0 488.0 L120.4 484.4 L120.4 480.4 L120.1 476.1 L119.6 471.7 L119.0 467.2 L118.3 462.9 L117.5 458.9 L116.9 455.3 L116.3 452.3 L116.0 450.0"/>
+<path class="ln d26" d="M104.9 519.1 L107.0 518.5 L109.7 517.6 L112.8 516.5 L116.2 515.4 L119.9 514.2 L123.7 513.1 L127.5 512.2 L131.2 511.5 L134.7 511.1 L137.7 511.2 L140.6 511.6 L143.5 512.4 L146.4 513.5 L149.4 514.9 L152.4 516.5 L155.5 518.1 L158.6 519.9 L161.9 521.7 L165.3 523.4 L168.7 524.9 L172.0 526.5 L175.5 528.5 L179.1 530.7 L182.9 533.1 L186.8 535.4 L190.8 537.5 L194.8 539.1 L199.0 540.1 L203.2 540.1 L207.4 538.9 L211.1 536.4 L214.5 532.9 L217.6 528.8 L220.5 524.1 L223.2 519.0 L225.8 513.6 L228.3 508.2 L230.7 502.9 L232.9 497.9 L234.9 493.3 L236.9 488.9 L238.6 484.5 L240.3 480.1 L241.8 475.8 L243.2 471.5 L244.5 467.2 L245.7 463.0 L246.9 458.8 L248.0 454.8 L249.1 450.8 L250.1 446.7 L250.9 442.5 L251.4 438.4 L251.9 434.4 L252.4 430.6 L252.9 426.9 L253.6 423.6 L254.4 420.6 L255.4 418.0 L256.6 415.8 L258.2 414.0 L260.0 412.3 L262.1 410.8 L264.5 409.5 L266.9 408.3 L269.6 407.4 L272.3 406.6 L275.0 406.0 L277.7 405.5 L280.3 405.2 L282.8 405.1 L285.5 405.3 L288.5 405.8 L291.6 406.5 L294.8 407.3 L297.8 408.2 L300.6 409.1 L303.2 409.9 L305.4 410.6 L307.2 411.1"/>
+<path class="ln d28" d="M307.2 411.1 L305.4 410.6 L303.2 409.9 L300.6 409.1 L297.8 408.2 L294.8 407.3 L291.6 406.5 L288.5 405.8 L285.5 405.3 L282.8 405.1 L280.5 405.2 L278.3 405.7 L275.9 406.9 L273.3 408.5 L270.5 410.5 L267.6 412.6 L264.8 414.6 L261.9 416.4 L258.9 417.6 L255.5 417.9 L252.0 416.5 L249.7 413.7 L248.4 410.3 L247.5 406.4 L246.9 402.1 L246.4 397.6 L246.0 392.9 L245.5 388.3 L244.9 384.1 L244.1 380.3 L243.0 377.2 L241.7 374.4 L240.3 371.6 L238.9 369.0 L237.4 366.6 L235.7 364.3 L233.9 362.2 L232.0 360.2 L229.7 358.3 L227.3 356.5 L224.4 354.8 L221.3 353.2 L217.7 351.7 L213.8 350.4 L209.6 349.1 L205.1 348.0 L200.5 346.9 L195.8 345.9 L191.0 345.0 L186.2 344.0 L181.5 343.2 L176.6 342.4 L171.2 342.0 L165.5 341.7 L159.5 341.5 L153.6 341.3 L147.9 341.0 L142.5 340.6 L137.7 339.8 L133.5 338.5 L130.0 336.5 L127.7 333.9 L126.3 330.9 L126.0 327.8 L126.5 324.7 L127.5 321.6 L129.0 318.4 L130.7 314.9 L132.7 311.2 L134.9 307.1 L137.1 302.6 L139.7 297.3 L142.9 291.4 L146.5 284.9 L150.4 278.0 L154.5 270.9 L158.8 263.6 L163.1 256.4 L167.3 249.4 L171.4 242.6 L175.3 236.3 L179.1 230.3 L183.1 224.5 L187.1 218.7 L191.1 213.2 L195.0 207.8 L198.8 202.5 L202.4 197.3 L205.7 192.3 L208.6 187.4 L211.1 182.5 L213.5 177.8 L215.7 173.1 L217.8 168.5 L219.7 164.1 L221.2 159.9 L222.4 155.8 L223.2 151.8 L223.6 148.0 L223.5 144.3 L222.9 140.8 L221.7 137.5 L219.7 134.1 L217.0 130.6 L213.7 127.2 L210.1 123.7 L206.2 120.3 L202.3 116.8 L198.4 113.3 L194.8 109.7 L191.5 106.0 L188.6 102.3 L185.7 98.4 L182.8 94.4 L180.0 90.5 L177.4 86.6 L174.8 82.9 L172.5 79.4 L170.5 76.4 L168.7 73.8 L167.4 71.8"/>
+<path class="ln d27" d="M308.0 408.0 L308.4 411.2 L308.9 415.6 L309.5 420.9 L310.3 426.8 L311.0 433.0 L311.7 439.2 L312.5 445.1 L313.1 450.4 L313.6 454.8 L314.0 458.0"/>
+<circle class="nd sm" cx="226" cy="140" r="4"/><circle class="nd sm" cx="178" cy="238" r="5"/><circle class="nd sm" cx="140" cy="304" r="4"/><circle class="nd sm" cx="86" cy="392" r="4"/><circle class="nd sm" cx="246" cy="376" r="4"/><circle class="nd sm" cx="206" cy="536" r="4"/>
+<circle class="nd" cx="116" cy="450" r="6"/><circle class="nd" cx="138" cy="508" r="5"/><circle class="nd" cx="170" cy="522" r="5"/><circle class="nd key" cx="314" cy="458" r="7"/>
+<g class="stay" transform="translate(170 70)"><circle r="10" style="fill:var(--gold)"/><path d="M-5 2.5 V-1 L0 -5 L5 -1 V2.5 Z" class="house"/></g><g class="stay" transform="translate(104 516)"><circle r="10" style="fill:var(--rock)"/><path d="M-5 2.5 V-1 L0 -5 L5 -1 V2.5 Z" class="house"/></g><g class="stay" transform="translate(308 408)"><circle r="10" style="fill:var(--lake)"/><path d="M-5 2.5 V-1 L0 -5 L5 -1 V2.5 Z" class="house"/></g>
+<g class="na" transform="translate(370 40)"><circle r="17" class="nac"/><path d="M0 -12 L6 6 L0 2 L-6 6 Z" class="nap"/><text class="nat" x="0" y="-21" text-anchor="middle">N</text></g>
+<text class="lbl sm it halo" x="66" y="52" text-anchor="middle">Great Salt Lake</text>
+<text class="lbl halo" x="188" y="66">SLC airport</text>
+<text class="lbl sm halo" x="188" y="83">Dec 24 night</text>
+<text class="lbl sm halo" x="238" y="138">Provo</text>
+<text class="lbl sm it halo" x="326" y="172" text-anchor="middle">Wasatch</text>
+<text class="lbl sm halo" x="162" y="238" text-anchor="end">Fillmore</text>
+<text class="lbl sm halo" x="162" y="255" text-anchor="end">Dec 25 picnic</text>
+<text class="lbl sm halo" x="124" y="304" text-anchor="end">Beaver</text>
+<text class="lbl sm it halo" x="188" y="318" text-anchor="middle">UT-20 pass</text>
+<text class="lbl sm halo" x="72" y="390" text-anchor="end">Cedar City</text>
+<text class="lbl halo" x="108" y="396">Zion Canyon</text>
+<text class="lbl sm halo" x="108" y="413">car Dec 25,</text>
+<text class="lbl sm halo" x="108" y="430">bus Dec 26</text>
+<text class="lbl halo" x="88" y="540" text-anchor="middle">Springdale</text>
+<text class="lbl sm halo" x="88" y="557" text-anchor="middle">Dec 25 night</text>
+<text class="lbl sm it halo" x="148" y="500">tunnel</text>
+<text class="lbl sm halo" x="150" y="558">Cordwood</text>
+<text class="lbl sm halo" x="150" y="575">Dec 26 lunch</text>
+<text class="lbl sm halo" x="236" y="380" text-anchor="end">Panguitch</text>
+<text class="lbl halo" x="300" y="372" text-anchor="middle">Ruby’s Inn</text>
+<text class="lbl sm halo" x="300" y="389" text-anchor="middle">Dec 26–27</text>
+<text class="lbl halo" x="306" y="532" text-anchor="middle">Bryce rim</text>
+<text class="lbl sm halo" x="306" y="549" text-anchor="middle">all day Dec 27</text>
+<text class="lbl sm dim halo" x="394" y="342" text-anchor="end">UT-12 east:</text>
+<text class="lbl sm dim halo" x="394" y="359" text-anchor="end">traded</text>
+<g class="pill"><rect x="10" y="146" width="176.0" height="46" rx="8" style="fill:var(--rock)"/><text class="pt b" x="18" y="164">Dec 25 · plan 5 h 50</text><text class="pt" x="18" y="184">+ 90-min picnic</text></g>
+<g class="pill"><rect x="218" y="196" width="176.0" height="46" rx="8" style="fill:var(--spruce)"/><text class="pt b" x="226" y="214">Dec 28 · plan 5 h 05</text><text class="pt" x="226" y="234">gone by 10:00 AM</text></g>
+<g class="pill"><rect x="24" y="594" width="176.0" height="46" rx="8" style="fill:var(--ember)"/><text class="pt b" x="32" y="612">Dec 26 · plan 2 h 25</text><text class="pt" x="32" y="632">shuttle first</text></g>
+<g class="pill"><rect x="226" y="594" width="136.0" height="46" rx="8" style="fill:var(--lake)"/><text class="pt b" x="234" y="612">Dec 27 · 10 min</text><text class="pt" x="234" y="632">to the rim</text></g>
+</svg>
+        <figcaption>
+          <div class="maplegend">
+            <span><i class="sw" style="border-color:var(--rock)"></i>Dec 25 to Zion</span>
+            <span><i class="sw" style="border-color:var(--ember)"></i>Dec 26 to Bryce</span>
+            <span><i class="sw" style="border-color:var(--lake)"></i>Dec 27 at Bryce</span>
+            <span><i class="sw" style="border-color:var(--spruce);border-top-style:dotted"></i>Dec 28 to the airport</span>
+            <span><i class="sw" style="border-color:var(--muted);border-top-style:dashed"></i>Traded away</span>
+            <span><svg class="pin" viewBox="-11 -11 22 22" aria-hidden="true"><circle r="10" style="fill:var(--rock)"/><path d="M-5 2.5 V-1 L0 -5 L5 -1 V2.5 Z" style="fill:var(--surface)"/></svg>Where you sleep</span>
+          </div>
+          <p class="mapnote">Schematic, not to scale. Drive times are the plan's padded times, not Google's.</p>
+          <a class="btn primary maplink" href="https://www.google.com/maps/dir/?api=1&amp;origin=Salt+Lake+City+International+Airport&amp;destination=Salt+Lake+City+International+Airport&amp;waypoints=Springdale%2C+UT%7CTemple+of+Sinawava%2C+Zion+National+Park%7CZion+Mountain+Ranch%2C+Mt+Carmel%2C+UT%7CRuby%27s+Inn%2C+Bryce+Canyon+City%2C+UT%7CSunset+Point%2C+Bryce+Canyon+National+Park&amp;travelmode=driving" target="_blank" rel="noopener">Open this route in Google Maps ↗</a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<nav class="jump" aria-label="Sections">
+  <div class="wrap" id="jump">
+    <a href="#verdict">The verdict</a><a href="#glance">At a glance</a><a href="#conditions">Weather &amp; roads</a><a href="#days">Day by day</a><a href="#tradeoffs">Tradeoffs</a><a href="#experiences">Experiences &amp; food</a><a href="#stay">Where to stay</a><a href="#costs">Costs</a><a href="#checklist">Checklist</a><a href="#packing">Packing</a><a href="#verify">Still to verify</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- VERDICT -->
+<section id="verdict">
+  <div class="sec-head">
+    <h2>The verdict: Zion first</h2>
+    <p class="muted">Lakshmi's new 5:10 PM departure freed Dec 28 and the Dec 27 night. I tested Zion-first against four other shapes, and it holds.</p>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <span class="tag done">The shape</span>
+      <p class="pick">Springdale Dec 25 → Bryce Dec 26 and 27 → airport Dec 28</p>
+      <p>Two parks, one long drive on Christmas Day, and a whole day at Bryce with no driving. NPS confirms the dates you found: the holiday shuttle runs Dec 26–Jan 2, and private cars can't use Zion Canyon Scenic Drive while it does. Christmas Day is the only day we can drive it ourselves.</p>
+      <p class="note go"><b>It also fixes the old plan's worst day.</b> Round 4 had the Bryce hike, five hours of driving and Temple Square on one Sunday. Now that Sunday is just Bryce.</p>
+    </div>
+    <div class="panel">
+      <h3>What it cost, against the round 4 plan</h3>
+      <div class="rule"><span class="ic" style="color:var(--rock)" aria-hidden="true">×</span><div><b>UT-12, the Hogsback and any chance of Capitol Reef.</b> This is the real tradeoff: the Dec 26 byway day became the Zion day.</div></div>
+      <div class="rule"><span class="ic" style="color:var(--rock)" aria-hidden="true">×</span><div><b>Temple Square, Red Iguana and the downtown loft.</b> The lights survive only as a bonus on Dec 24.</div></div>
+      <div class="rule"><span class="ic" style="color:var(--rock)" aria-hidden="true">×</span><div><b>A sure Christmas dinner.</b> Ruby's buffet was walk-in. Springdale needs a phone call, with a backup table held.</div></div>
+      <div class="rule"><span class="ic" style="color:var(--rock)" aria-hidden="true">×</span><div><b>A lazy Dec 28.</b> It's now a drive with a 10:00 AM hard limit.</div></div>
+      <div class="rule ok"><span class="ic" aria-hidden="true">$</span><div><b>About $15 more each</b> on the Practical plan: $775 against $760, mostly the second park fee.</div></div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:16px">
+    <h3>The five shapes, side by side</h3>
+    <p class="muted small">Driving is Google's typical time for the actual day where it gives one, plus 25%. The numbers in brackets are your park ranking.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Shape</th><th class="n">Padded driving</th><th>What you really see</th><th>Pace and risk</th><th>Verdict</th></tr></thead>
+      <tbody>
+        <tr><td><b>Zion first, then Bryce</b> <span class="tag done">Chosen</span></td><td class="n">about 13 h 20</td><td>Bryce (1) with a full day; Zion (4) by car and on foot</td><td>One long day, Dec 25. Dec 28 has a 10:00 limit</td><td>Best pace, and Bryce gets the most time of any two-park shape</td></tr>
+        <tr><td><b>Bryce only, plus UT-12</b><br><span class="small muted">Round 4, with Dec 27 now at Bryce</span></td><td class="n">about 14 h 40</td><td>Bryce (1) and the Hogsback</td><td>Lowest risk, and Ruby's Christmas buffet. Same Dec 28 limit</td><td>The safe choice, but one park in four days</td></tr>
+        <tr><td><b>Moab first, then Bryce</b></td><td class="n">about 16–17 h</td><td>Arches (2), Canyonlands (3), and Bryce (1) for one sunset</td><td>5 h 30 across Utah on Dec 27, reaching Bryce around 4:00 PM. No hike there</td><td>The only shape that beats ours on your ranking. It fails because Bryce is the must</td></tr>
+        <tr><td><b>Bryce, then across to Moab</b></td><td class="n">about 16 h</td><td>Bryce (1) in full; Capitol Reef (5) through the window; Arches (2) for about an hour at dawn</td><td>6 h 20 over the Hogsback and Boulder Mountain on Dec 27, arriving near dark</td><td>Four names on the list, two of them barely seen</td></tr>
+        <tr><td><b>Zion, Bryce, then a Torrey night</b></td><td class="n">about 15 h 40</td><td>Bryce (1) minus its evening, Zion (4), a morning look at Capitol Reef (5)</td><td>Crosses the 9,600 ft mountain road around dusk after the hike</td><td>Trades the Bryce sunset and dark sky for your number 5</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="panel">
+      <h3>Dec 28: is the buffer real?</h3>
+      <p class="muted small">Bryce to the airport is 3 h 40–4 h 30 on Google for a 10 AM Monday start. Every row adds the same things: the padded drive (5 h 05), the lunch shown, then 25 minutes for fuel, the car return and the walk in. Deadline: 4:00 PM.</p>
+      <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Leave Bryce</th><th>Lunch</th><th>At the airport</th><th>In the terminal</th><th>Time to spare</th></tr></thead>
+        <tbody>
+          <tr><td><b>9:30</b> <span class="tag done">Plan</span></td><td>45 min in Fillmore</td><td>3:20</td><td>3:45</td><td>15 min</td></tr>
+          <tr><td><b>10:00</b> <span class="tag ver">Limit</span></td><td>To go only</td><td>3:05</td><td>3:30</td><td>30 min, less the pick-up. A 45-min lunch misses by 15</td></tr>
+          <tr><td><b>10:30</b> <span class="tag book">Too late</span></td><td>No stop at all</td><td>3:35</td><td>4:00</td><td>None. Any stop misses the deadline</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note"><b>Honest answer: 9:30 is the plan, and 10:00 works only with lunch to go.</b> At 9:30, lunch is also your cushion: cut it short and you get those minutes back. The buffer covers slow traffic. It doesn't cover a closed road, so check UT-20 the night before. From Springdale the padded drive is 5 h 50, so you'd have to leave by about 9:15, with lunch to go, for the same 30 minutes. You were right to avoid sleeping there on Dec 27.</p>
+    </div>
+    <div class="panel">
+      <h3>Two weak spots</h3>
+      <div class="rule"><span class="ic" aria-hidden="true">!</span><div><b>Christmas afternoon is tight.</b> Leaving at 9:00, with full padding and a 90-minute picnic, you reach Zion about 4:20. Sunset is 5:21. That also means breakfast at 8:15 after a midnight check-in. If you're late the drive ends at Zion Lodge, and the shuttle covers the rest the next morning.</div></div>
+      <div class="rule"><span class="ic" aria-hidden="true">!</span><div><b>Springdale is filling up.</b> The best-value room had 2 left on Mon Dec 21, and several of the good ones are non-refundable. Book that night before anything else.</div></div>
+      <p class="note go"><b>If you'd rather not risk either:</b> Bryce only, plus UT-12, is a perfectly good trip. It gives up Zion, not Bryce.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AT A GLANCE -->
+<section id="glance">
+  <div class="sec-head">
+    <h2>At a glance</h2>
+    <p class="muted">Who's booked, what's open, and where each must-do landed.</p>
+  </div>
+
+  <div class="cards">
+    <article class="swap">
+      <span class="tag done">Booked</span>
+      <div class="if">Rohit · Delta, Boston ⇄ SLC</div>
+      <ul class="then">
+        <li><b>DL 445</b> Thu Dec 24: leaves BOS 4:55 PM ET, lands SLC 8:23 PM MT</li>
+        <li><b>DL 702</b> Mon Dec 28: leaves SLC 5:30 PM MT, lands BOS 11:58 PM ET</li>
+      </ul>
+      <div class="cost">$599.80 round trip</div>
+    </article>
+    <article class="swap">
+      <span class="tag done">Plan set</span>
+      <div class="if">Rohit · Logan Express from Framingham</div>
+      <ul class="then">
+        <li>Out: 2:00 PM bus Dec 24, at Logan about 2:45 PM</li>
+        <li>Back: aim for the 12:30 AM bus; the last one leaves at 1:15 AM</li>
+      </ul>
+      <div class="cost">Parking $7/day + $9 each way ≈ $53. Parking is first-come and not guaranteed.</div>
+    </article>
+    <article class="swap">
+      <span class="tag done">Booked</span>
+      <div class="if">Vaishu · JetBlue B6 247, BOS → SLC</div>
+      <ul class="then">
+        <li>Thu Dec 24: leaves BOS 6:59 PM ET, lands SLC <b>10:35 PM</b> MT</li>
+        <li>Booked</li>
+        <li>Mon Dec 28 return: <b>not booked</b>. Target a mid to late afternoon departure; options are below.</li>
+      </ul>
+      <div class="cost">Vaishu is the last one in, so Dec 24 is pickup and bed, nothing else.</div>
+    </article>
+    <article class="swap">
+      <span class="tag done">Return set</span>
+      <div class="if">Lakshmi · from Sunnyvale</div>
+      <ul class="then">
+        <li>Lands SLC about 8:00 PM Thu Dec 24 (exact flight TBC)</li>
+        <li><b>Leaves SLC Mon Dec 28 at 5:10 PM</b>, rebooked from the early morning</li>
+      </ul>
+      <div class="cost">This change is what frees Dec 27 and Dec 28 and makes two parks possible.</div>
+    </article>
+    <article class="swap">
+      <span class="tag done">Booked · the car</span>
+      <div class="if">Avis · SLC airport</div>
+      <ul class="then">
+        <li>Intermediate SUV (Mazda CX-50 or similar), <b>AWD</b>. Booked</li>
+        <li>Pick up Thu Dec 24, <b>8:30 PM</b>. Return Mon Dec 28, <b>8:30 PM</b>. Both times final (Avis modification email).</li>
+        <li><b>$459.75</b> all-in, $153.25 each. Unlimited miles, nothing paid, due at the counter, free cancellation. The Avis website confirmation shows $331.96 of savings applied.</li>
+      </ul>
+      <div class="cost"><b>Backup, to cancel before Dec 24:</b> Enterprise full-size sedan (Nissan Altima or similar), front-wheel drive, backup hold, Dec 24 9:00 PM to Dec 28 9:00 PM, $295.68 ($98.56 each), unlimited miles. <a href="#awd">Where the AWD matters</a>.</div>
+    </article>
+    <article class="swap">
+      <span class="tag book">Open decisions</span>
+      <div class="if">Four things to settle, in this order</div>
+      <ul class="then">
+        <li><b>Christmas night in Springdale</b>: 2 left at the pick (<a href="#stay">Where to stay</a>)</li>
+        <li><b>Christmas dinner</b>: call Spotted Dog, hold Cordwood</li>
+        <li><b>Bryce nights</b>: Ruby's Inn, or its cheaper sister lodge</li>
+        <li><b>Vaishu's Dec 28 flight</b>: mid to late afternoon</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="panel">
+      <h3>Must-dos: where each one landed</h3>
+      <p class="muted small">Numbered by your ranking. One anchor a day, with no exceptions this time.</p>
+      <div id="mustList"></div>
+    </div>
+    <div class="panel">
+      <h3>Estimated cost per person</h3>
+      <p class="muted small">Shared costs: car, lodging, park fee, fuel and a food ballpark. Bars use the Avis SUV ($153.25 each); the line under each shows the sedan backup, $54.69 less each. Rohit adds his flight and bus. Calculator in <a href="#costs">Costs</a>.</p>
+      <div class="bars" id="glanceBars"></div>
+      <h3 style="margin-top:18px">Vaishu's Mon Dec 28 return options</h3>
+      <p class="muted small">One-way fares to Boston on Expedia, basic economy, read Mon Dec 21. Not booked. The options leaving between 1:00 and 2:15 PM don't fit a morning departure from Bryce, so they're left out.</p>
+      <div class="bars" id="flightBars"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONDITIONS -->
+<section id="conditions">
+  <div class="sec-head">
+    <h2>Weather, light and roads</h2>
+    <p class="muted">Every forecast row is a National Weather Service run read Mon Dec 21, in the evening; the seasonal average is labelled. Your numbers hold at Bryce. Springdale looks a little warmer than you found on Dec 26–28, at 56–57°F. Southern Utah stays dry from Dec 24 to 28.</p>
+  </div>
+  <div class="grid2" id="wxGrid"></div>
+
+  <div class="panel" style="margin-top:16px">
+    <div class="wx-day"><h3>Sun and moon</h3><span class="small muted">US Naval Observatory, MST. Full moon Dec 23, 6:28 PM.</span></div>
+    <div class="sunrow" id="sunRow"></div>
+    <p class="note">The moon is just past full, which is great for snowy hoodoos and bad for stars. It rises later each night, so Sunday has the longest dark window: <b>Dec 27, about 6:45–9:55 PM</b> at Bryce. That's why the dark-sky hour moved there.</p>
+  </div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="panel">
+      <h3>Winter driving in the Avis AWD SUV</h3>
+      <div class="rule ok"><span class="ic">✓</span><div><b>The car is the AWD SUV.</b> Dec 25–28 is forecast dry from Beaver south, and the snow is due Dec 21–22, before we arrive. AWD helps you get moving and climb in snow if a storm slips in. It doesn't help you stop or steer on ice, so drive the passes as carefully as you would in any car.</div></div>
+      <div class="rule"><span class="ic">!</span><div><b>Backup sedan only: no chains.</b> Enterprise's FAQ says it doesn't provide chains or traction devices, and they can't go on its cars unless state law requires them. Its cars come with all-season tires.</div></div>
+      <div class="rule"><span class="ic">!</span><div><b>Backup sedan only: the Cottonwood canyons are out.</b> UDOT's traction law needs snowflake (3PMSF) tires or chains on two-wheel-drive cars when it's in force. It's not on our route, but with the front-wheel-drive sedan it rules out a ski detour.</div></div>
+      <div class="rule ok"><span class="ic">✓</span><div><b>When not to drive:</b> if <a href="https://udottraffic.utah.gov" target="_blank" rel="noopener">UDOT Traffic</a> shows snow on UT-9 or UT-20 the night before, or if it's getting dark before a pass. Turn back rather than push on. Keep the tank above half on UT-9 and US-89.</div></div>
+    </div>
+    <div class="panel" id="awd">
+      <h3>Where the AWD actually matters</h3>
+      <p class="muted small">The specific places and days where the SUV earns its extra $164.07 over the sedan backup, if the forecast turns.</p>
+      <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Day</th><th>Road</th><th>Why it matters</th><th>Driving rule</th></tr></thead>
+        <tbody id="awdRows"></tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DAYS -->
+<section id="days">
+  <div class="sec-head">
+    <h2>Day by day</h2>
+    <p class="muted">Each day opens with its rhythm: the one anchor, the easy secondary, the slow block, and what drops first if you linger. Every plan still works running 45 minutes late, except Dec 28, which has a hard limit. Drive times are Google Maps figures read Dec 21, for the real day and hour on the long legs, padded about 25%. Tap a stop for details.</p>
+  </div>
+  <div class="daynav" id="dayNav"></div>
+  <div class="btnrow" style="margin-top:0"><button class="btn" id="expandAll" type="button" aria-pressed="false">Expand all stops</button></div>
+  <div id="dayList"></div>
+</section>
+
+<!-- TRADEOFFS -->
+<section id="tradeoffs">
+  <div class="sec-head">
+    <h2>Tradeoffs, honestly</h2>
+    <p class="muted">The route question is settled <a href="#verdict">above</a>. These are the three smaller calls still open, each with two real options.</p>
+  </div>
+  <div class="tcards" id="tradeList"></div>
+  <div class="panel" style="margin-top:16px" id="deferred">
+    <h3>Deferred to a future trip</h3>
+    <p class="muted small">Nothing here extends the trip past Mon Dec 28. These still don't fit, even with the extra time, and here's why.</p>
+    <div id="deferList"></div>
+  </div>
+  <div class="panel" style="margin-top:16px">
+    <h3>Not this trip, and why</h3>
+    <div id="notList"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section id="experiences">
+  <div class="sec-head">
+    <h2>Experiences and food</h2>
+    <p class="muted">Each experience shows its best time and its cost. My own ideas are labelled. All of them are low effort.</p>
+  </div>
+  <div class="panel">
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Experience</th><th>Day</th><th>Best time</th><th class="n">Cost</th><th>Status</th></tr></thead>
+      <tbody id="expRows"></tbody>
+    </table>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:16px">
+    <h3>Food, checked for Christmas week</h3>
+    <p class="muted small">Christmas Eve and Christmas Day get extra care. Anything not confirmed by the place itself or a dated source is marked verify.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Place</th><th>Where</th><th>Our slot</th><th>Status</th><th>Notes</th></tr></thead>
+      <tbody id="foodRows"></tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- STAY -->
+<section id="stay">
+  <div class="sec-head">
+    <h2>Where to stay</h2>
+    <p class="muted">A booking-ready shortlist for each night, winner first, built from a hotel-versus-Airbnb comparison for 3 adults. Every total is the true total for the stay. Airbnb: the nightly rate (Airbnb now folds cleaning and service fees into it) plus tax, read from each listing's checkout page. Hotels: Expedia's total with taxes and fees, plus parking where the hotel charges it. All read Mon Dec 21. Only the nights that moved were re-compared; the airport night is unchanged. These are options to book, not bookings.</p>
+  </div>
+  <div class="stay-top">
+    <div class="panel">
+      <span class="tag done">Recommended: Practical</span>
+      <p class="pick">Homewood Suites Airport → Montclair at Zion → Ruby's Inn ×2</p>
+      <p>Hotels win all four nights this time. Two are arrive-late, leave-early nights where a kitchen goes unused, and at Bryce the 10-minute drive to the rim is worth more than the $48 each the best Airbnb saves. <b>$821 for 4 nights, $273.67 each.</b></p>
+      <p class="note go"><b>Budget:</b> Bryce View Lodge instead of Ruby's. $659, $219.67 each. <b>Experience:</b> Zion Lodge on Christmas night and the Gemini glass dome on Dec 26. About $1,570, $523 each: an estimate, because Clear Sky shows no tax before checkout.</p>
+      <p class="note"><b>Booking order for Vaishu:</b> Springdale first (2 left at Montclair, Mon Dec 21 evening). Then the dome if you want it (1 left). Then Ruby's, then Homewood, which cancels free until Dec 23.</p>
+    </div>
+    <div class="panel">
+      <h3>Lodging per person, by plan</h3>
+      <p class="muted small">All 4 nights, split 3 ways</p>
+      <div class="bars" id="stayBars"></div>
+    </div>
+  </div>
+  <div class="sec-sub">
+    <h3>The picks, up close</h3>
+    <p class="muted small">What each recommended place is like, with a photo where a free-to-use one exists. Prices and terms are the same as in the tables below.</p>
+  </div>
+  <div class="staytiles" id="stayTiles"></div>
+  <div id="nightList"></div>
+</section>
+
+<!-- COSTS -->
+<section id="costs">
+  <div class="sec-head">
+    <h2>Cost per person</h2>
+    <p class="muted">Change the inputs to see the split. The car, lodging, park fees and fuel are divided by 3. Food is a per-person ballpark, not a verified number.</p>
+  </div>
+  <div class="cost-grid">
+    <form class="panel" id="costForm" onsubmit="return false">
+      <div class="field"><label for="sc">Plan</label>
+        <select id="sc">
+          <option value="R">Practical (recommended)</option>
+          <option value="B">Budget</option>
+          <option value="E">Experience (Zion Lodge + dome, estimate)</option>
+        </select>
+      </div>
+      <div class="field"><label for="car">Car</label>
+        <select id="car">
+          <option value="V">Avis AWD SUV, $459.75 (the car)</option>
+          <option value="S">Backup scenario: Enterprise sedan, $295.68</option>
+        </select>
+      </div>
+      <div class="field"><label for="food">Food per person, whole trip ($)</label><input id="food" type="number" inputmode="decimal" min="0" step="10" value="300"></div>
+      <div class="field"><label for="gas">Gas price ($/gal; AAA Utah average Dec 20: $3.09)</label><input id="gas" type="number" inputmode="decimal" min="0" step="0.01" value="3.09"></div>
+      <div class="field"><label for="mpg">Car mpg (unverified; 30 assumed, the CX-50 may do worse)</label><input id="mpg" type="number" inputmode="decimal" min="5" step="1" value="30"></div>
+      <div class="field"><label for="extra">Extra miles (side trips)</label><input id="extra" type="number" inputmode="decimal" min="0" step="10" value="0"></div>
+      <label class="cbx" for="ro"><input id="ro" type="checkbox"> Include Rohit's flight and Logan Express</label>
+    </form>
+    <div class="panel">
+      <p class="muted" id="perLabel">Per person, shared costs</p>
+      <p class="big" id="perBig">$0</p>
+      <div id="costRows" style="margin-top:12px"></div>
+      <h3 style="margin-top:20px">All three plans, with the car chosen above</h3>
+      <div class="bars" id="scBars"></div>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:16px">
+    <h3>Per person: three plans, against round 4</h3>
+    <p class="muted small">Same food, gas, mpg and extra-mile inputs as above, for both rounds. Car split: $153.25 each with the Avis SUV, the car we’re taking. The sedan column ($98.56 each) is only the backup scenario. Everything else is split 3 ways the same.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Plan</th><th class="n">Lodging each</th><th class="n">With the Avis SUV</th><th class="n">Round 4 version</th><th class="n">Backup: sedan</th><th class="n">Rohit all-in, SUV / sedan</th></tr></thead>
+      <tbody id="bothRows"></tbody>
+    </table>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:16px">
+    <h3>Park fees: pay at the gate</h3>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Park</th><th>Fee</th><th class="n">Per car</th></tr></thead>
+      <tbody>
+        <tr><td>Zion</td><td>Private vehicle, valid 7 days</td><td class="n"><b>$35</b></td></tr>
+        <tr><td>Bryce Canyon</td><td>Private vehicle, valid 7 days</td><td class="n"><b>$35</b></td></tr>
+        <tr><td>America the Beautiful</td><td>All parks for a year. Doesn't pay for itself against $70 of fees.</td><td class="n">$80</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note small">Source: NPS park data, read Dec 21. Bryce and Zion add a $100 fee per non-US-resident visitor aged 16 or over, unless they enter on an annual pass. If anyone in the group isn't a US resident, buy the $250 non-resident America the Beautiful pass, which covers it.</p>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="checklist">
+  <div class="sec-head">
+    <h2>Bookings and checklist</h2>
+    <div style="min-width:240px"><p class="muted small" id="ckCount">0 of 0 done</p><div class="progress" aria-hidden="true"><div id="ckBar" style="width:0"></div></div></div>
+  </div>
+  <div class="check-groups" id="ckGroups"></div>
+  <p class="muted small" style="margin-top:10px">Ticks are saved in this browser only.</p>
+</section>
+
+<!-- PACKING -->
+<section id="packing">
+  <div class="sec-head">
+    <h2>Packing, by elevation</h2>
+    <p class="muted">Lakshmi is right: Bryce is a different climate. It's up to 19°F colder by day than Springdale on Dec 26, so pack for Bryce and take layers off in Zion.</p>
+  </div>
+  <div class="panel">
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Place</th><th>Elevation</th><th>Our nights</th><th class="n">Days</th><th class="n">Nights</th><th>What it means</th></tr></thead>
+      <tbody id="packTemps"></tbody>
+    </table>
+    </div>
+  </div>
+  <div class="cards" style="margin-top:16px">
+    <article class="swap"><div class="if" style="margin-top:0">Wear and carry</div><ul class="then">
+      <li>Insulated jacket plus fleece mid-layer and a thermal base layer: you'll be standing still on a freezing overlook after sunset</li>
+      <li>Warm hat, real gloves (not liners), neck gaiter, wool socks</li>
+      <li>Waterproof boots with grip</li>
+      <li><b>Traction devices</b> (microspikes or similar): NPS recommends them on every Bryce winter hike, and Zion's shaded paths can be icy. Buy before the trip: Ruby's rents them, but Zion comes first.</li>
+      <li>Sunglasses and sunscreen: snow glare at 8,000 ft</li>
+    </ul></article>
+    <article class="swap"><div class="if" style="margin-top:0">In the car</div><ul class="then">
+      <li>Ice scraper (check the rental has one)</li>
+      <li>Snacks and water for Christmas Day: no sit-down lunch on the route is verified open</li>
+      <li>Offline Google Maps for Zion, US-89 and Bryce: signal can drop for long stretches</li>
+      <li>Blanket or spare layer in case you stop on a pass</li>
+      <li>Headlamp or a red light for the dark-sky hour</li>
+    </ul></article>
+    <article class="swap"><div class="if" style="margin-top:0">Notes</div><ul class="then">
+      <li>No microspikes in your bag? Shops in Springdale may be shut on Christmas Day, so don’t count on buying them there</li>
+      <li>Only drivers on the Avis contract may drive. Add them at the counter (fee unverified).</li>
+      <li>Altitude: go slow on the climb out of the canyon on Dec 27</li>
+      <li>Holiday hours change: call any restaurant before going on Dec 24–25</li>
+    </ul></article>
+  </div>
+</section>
+
+<!-- VERIFY -->
+<section id="verify">
+  <div class="sec-head">
+    <h2>Still to verify</h2>
+    <p class="muted">Nothing below was confirmed by a source on Dec 20–21. It's labelled <span class="tag ver">verify</span> or <span class="tag book">call</span> wherever it appears in the plan.</p>
+  </div>
+  <div class="panel"><ul id="verifyList"></ul></div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <h3>Sources checked Sun Dec 20 – Mon Dec 21, 2026</h3>
+  <ul>
+    <li>Zion shuttle dates, hours and the private-car rule: <a href="https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm" target="_blank" rel="noopener">NPS Zion shuttle</a> · Overnight-guest exception: <a href="https://www.zionlodge.com/lodging/lodge-policies/" target="_blank" rel="noopener">Zion Lodge policies</a></li>
+    <li>Zion trails, closures and tunnel limits: <a href="https://www.nps.gov/zion/planyourvisit/conditions.htm" target="_blank" rel="noopener">NPS Zion conditions</a> and NPS pages for each trail</li>
+    <li>Bryce trail closures and road status: <a href="https://www.nps.gov/brca/planyourvisit/conditions.htm" target="_blank" rel="noopener">NPS Bryce conditions</a> · <a href="https://www.nps.gov/brca/planyourvisit/winter.htm" target="_blank" rel="noopener">Bryce in winter</a> · December norms: <a href="https://www.nps.gov/brca/planyourvisit/weather.htm" target="_blank" rel="noopener">NPS Bryce weather</a></li>
+    <li>Capitol Reef roads (Dec 20): <a href="https://www.nps.gov/care/planyourvisit/conditions.htm" target="_blank" rel="noopener">NPS Capitol Reef conditions</a> · Arches and Canyonlands: NPS park pages · Park fees: NPS park data</li>
+    <li>Christmas menu at Zion Lodge: <a href="https://www.zionlodge.com/dining-shopping/red-rock-grill/reservations-christmas/" target="_blank" rel="noopener">Red Rock Grill</a> · Restaurant tables for three: OpenTable, Mon Dec 21 · Ruby's restaurants, gear rental and skating: <a href="https://www.rubysinn.com/" target="_blank" rel="noopener">rubysinn.com</a></li>
+    <li>Hotel totals, room counts and terms: Expedia property pages, 3 adults, Mon Dec 21 evening · Clear Sky domes: the resort's own booking page · Airbnb totals: Airbnb listing pages, 3 adults, viewed logged out</li>
+    <li>Vaishu's return fares: Expedia, Dec 21 · Car: Avis booking, with the 8:30 PM pickup and return confirmed by Avis’s modification email, and $331.96 of savings shown on the Avis website confirmation, as Rohit reported · Backup: Enterprise backup hold, as Rohit gave it</li>
+    <li>Temple Square lights and hours: Church News, Nov 23, 2026 · <a href="https://www.templesquare.org" target="_blank" rel="noopener">TempleSquare.org</a> · Christmas Eve dining in SLC: <a href="https://www.sltrib.com/artsliving/food/2026/12/06/christmas-utah-restaurants/" target="_blank" rel="noopener">Salt Lake Tribune, Dec 6, 2026</a></li>
+    <li>Forecasts: NWS point forecasts, Mon Dec 21 evening · Sun and moon: US Naval Observatory · Drive times: Google Maps, Dec 21 · Gas: AAA state average, Dec 20</li>
+    <li>Cottonwood traction law: <a href="https://cottonwoodcanyons.udot.utah.gov/traction-law/" target="_blank" rel="noopener">UDOT</a> · Chains on rentals: <a href="https://www.enterprise.com/en/help/faqs/rental-car-snow-chains.html" target="_blank" rel="noopener">Enterprise FAQ</a></li>
+  </ul>
+</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => '$' + Math.round(n).toLocaleString('en-US');
+const money2 = n => '$' + n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const store = {
+  get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
+  set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+};
+
+/* theme */
+const applyTheme = t => { if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme; };
+applyTheme(store.get('ss-theme'));
+$('themeBtn').addEventListener('click', () => {
+  const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  applyTheme(next); store.set('ss-theme', next);
+});
+
+/* must-dos */
+const MUST = [
+  ['in','1 · Bryce: Queens Garden + Navajo Loop','Sun Dec 27, 10:00 AM–1:00 PM, on a full Bryce day. Wall Street side closed for winter, Two Bridges side open','d27'],
+  ['in','1 · Bryce rim at sunset','Sun Dec 27, 4:30–5:17 PM. A second chance on Sat Dec 26 if you skip the Canyon Overlook','d27'],
+  ['in','4 · Zion Canyon, both ways','By our own car on Christmas afternoon, then by shuttle and on foot on Sat Dec 26','d25'],
+  ['out','2 · Arches, and 3 · Canyonlands','Even with Dec 28 back, Moab only fits by cutting Bryce to one sunset. Tested below','verdict'],
+  ['out','5 · Capitol Reef, and UT-12 with the Hogsback','Traded for Zion and a full Bryce day','verdict'],
+  ['opt','Temple Square lights','Only as a bonus on Thu Dec 24, between landings. No other evening is in Salt Lake City','d24']
+];
+const mIcon = {in:['✓','var(--spruce)','In the plan'], opt:['?','var(--lake)','Bonus only'], out:['×','var(--rock)','Not this trip']};
+$('mustList').innerHTML = MUST.map(m => `<div class="rule"><span class="ic" style="color:${mIcon[m[0]][1]}" aria-hidden="true">${mIcon[m[0]][0]}</span><div><b><a href="#${m[3]}">${m[1]}</a></b> <span class="tag">${mIcon[m[0]][2]}</span><br><span class="small muted">${m[2]}</span></div></div>`).join('');
+
+/* weather */
+const WX = [
+  {name:'Zion Canyon and Springdale · 3,900–4,300 ft', src:'NWS point forecasts, read Mon Dec 21, evening', rows:[
+    ['Fri 25','Springdale: mostly sunny, dry','51°','27°',0],
+    ['Fri 25','Zion Canyon floor: mostly sunny','49°','21°',0],
+    ['Sat 26','Springdale: sunny','57°','33°',0],
+    ['Sat 26','Zion Canyon floor: sunny','55°','26°',0],
+    ['Sat 26','East side, by the Canyon Overlook: sunny','50°','28°',0]]},
+  {name:'Bryce Canyon · 8,000–9,100 ft', src:'NWS point forecast for the rim, read Mon Dec 21, evening', rows:[
+    ['Thu 24','Sunny','36°','14°',0],
+    ['Fri 25','Mostly sunny','37°','13°',0],
+    ['Sat 26','Sunny','38°','15°',0],
+    ['Sun 27','Sunny, wind 3–7 mph','40°','15°',0],
+    ['Mon 28','Sunny','38°','',0],
+    ['Dec norm','Seasonal average, not a forecast (NPS)','36°','15°',0,1]],
+   note:'Snow is forecast for Dec 21–22, before we arrive, so expect white hoodoos and packed ice on the trails.'},
+  {name:'The road: SLC, Beaver, Panguitch', src:'NWS point forecasts, read Mon Dec 21, evening', rows:[
+    ['Thu 24','SLC airport: 25% chance of light snow late','36°','28°',1],
+    ['Fri 25','SLC airport: 39% chance of light snow','41°','26°',1],
+    ['Fri 25','Beaver, on I-15: dry','42°','17°',0],
+    ['Mon 28','Panguitch: dry','43°','',0],
+    ['Mon 28','Beaver: dry','47°','',0],
+    ['Mon 28','SLC airport: mostly sunny, 5% chance','41°','',0]],
+   note:'The one snow risk on the route is leaving Salt Lake City on Christmas morning.'},
+  {name:'Not on this trip · Moab and Capitol Reef', src:'NWS point forecasts, read Mon Dec 21, evening', rows:[
+    ['Sat 26','Moab: sunny','46°','24°',0],
+    ['Sun 27','Moab: mostly sunny','46°','22°',0],
+    ['Sat 26','Capitol Reef: sunny','39°','23°',0],
+    ['Sun 27','Capitol Reef: mostly sunny','40°','22°',0]],
+   note:'Weather isn’t why these are out. Distance is.'}
+];
+$('wxGrid').innerHTML = WX.map(w => `<div class="panel"><div class="wx-day"><h3>${w.name}</h3><span class="small muted">${w.src}</span></div>${
+  w.rows.map(r => `<div class="wx-row${r[5]?' na':''}"><span class="d">${r[0]}</span><span class="n${r[4]?' snow':''}">${r[1]}</span><span class="t">${r[2]}${r[3]?` <small>/ ${r[3]}</small>`:''}</span></div>`).join('')
+}${w.note ? `<p class="note small">${w.note}</p>` : ''}</div>`).join('');
+
+const SUN = [
+  ['Thu 24','SLC','7:50','5:05','Moon 99%'],
+  ['Fri 25','Springdale','7:44','5:21','Moonrise 7:31 PM, 95%'],
+  ['Sat 26','Zion → Bryce','7:44','5:17 Bryce','Moonrise 8:44 PM, 89%'],
+  ['Sun 27','Bryce','7:43','5:17','Dark 6:45–9:55 PM'],
+  ['Mon 28','Bryce → SLC','7:43','5:08 SLC','']
+];
+$('sunRow').innerHTML = SUN.map(s => `<div class="sun"><span>${s[0]} · ${s[1]}</span><b>↑ ${s[2]} &nbsp;↓ ${s[3]}</b>${s[4] ? `<span>${s[4]}</span>` : ''}</div>`).join('');
+
+const AWD = [
+  ['Fri 25','I-15 out of Salt Lake City','39% chance of light snow on Christmas morning','Check UDOT at breakfast. If it’s snowing, leave on time and drive slower; the canyon drive is what shrinks'],
+  ['Sat 26','UT-9 switchbacks and the Zion–Mt Carmel tunnel','Steep, and can close for snow, ice or rockfall (NPS). The CX-50 fits: limits are 7 ft 10 in wide and 11 ft 4 in tall, no permit','If it closes, go around on I-15 and UT-20: 145 mi, 2 h 10–2 h 50 on Google. Skip the Canyon Overlook and Cordwood'],
+  ['Sat 26 – Mon 28','Bryce rim roads','Plowed, but the road past mile 3 closes after storms (NPS)','The four main overlooks stay reachable; Rainbow Point is optional'],
+  ['Mon 28','UT-20 between US-89 and I-15','The only pass between Bryce and the flights','If UDOT shows snow, take US-89 north to I-70 (about 11 min longer on Google) and leave by 9:00'],
+  ['Every day','Trailheads and parking lots','Packed ice at Bryce, icy patches in Zion’s shade','Your boots and traction devices matter more than the car here']
+];
+$('awdRows').innerHTML = AWD.map(r => `<tr><td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+
+/* flights */
+const FL = [
+  ['Delta DL 702, SLC → BOS nonstop','5:30 PM → 11:58 PM. Same flight as Rohit',396.83,1],
+  ['Delta DL 696, SLC → BOS nonstop','11:52 PM, overnight',396.83],
+  ['JetBlue B6 248, SLC → BOS nonstop','11:05 PM → 5:29 AM',391.27],
+  ['American or United, one stop','11:49 PM or 11:59 PM',360.05]
+];
+const flMax = Math.max(...FL.map(f => f[2]));
+$('flightBars').innerHTML = FL.map(f => `<div class="bar${f[3]?' hl':''}"><div class="lab"><b>${f[0]}</b><span>${f[1]}</span></div><div class="v">$${Math.round(f[2])}</div><div class="track"><div class="fill" style="width:${f[2]/flMax*100}%"></div></div></div>`).join('');
+
+/* days */
+const MAPS = (o,d,w) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(o)}&destination=${encodeURIComponent(d)}${w?`&waypoints=${encodeURIComponent(w)}`:''}&travelmode=driving`;
+const C = {fly:'var(--lake)', city:'var(--gold)', park:'var(--rock)', food:'var(--ember)', drive:'var(--road)', rest:'var(--spruce)'};
+const DAYS = [
+ {id:'d24', badge:'Thu Dec 24 · Christmas Eve', title:'Land, collect everyone, sleep', stats:['SLC 36° / 28°','Light snow late: 25%','Last landing 10:35 PM'],
+  rh:{anchor:'None, on purpose. Arrivals only.', second:'Food for Rohit and Lakshmi while they wait for Vaishu', slow:'About 9:15–10:15 PM: eat, then wait', drop:'The Temple Square bonus goes first, then dinner becomes takeout'},
+  line:'Lakshmi lands around 8:00, Rohit at 8:23, the car is ready at 8:30, and Vaishu lands at 10:35. The hotel is five minutes from the terminal.',
+  maps:[['Airport → airport hotels', MAPS('Salt Lake City International Airport','Homewood Suites by Hilton Salt Lake City Airport')]],
+  stops:[
+   {t:'2:00',z:'PM ET',c:C.fly,title:'Rohit: Logan Express from Framingham',sub:'At Logan about 2:45 PM',tags:[['done','Plan set']],
+    why:'That leaves just over 2 hours at Logan before a 4:55 PM departure on Christmas Eve.',
+    blocks:[['Do',['Get to the Framingham lot early: parking is first-come','$7/day parking + $9 each way']]]},
+   {leg:'DL 445 · 4:55 PM ET → 8:23 PM MT'},
+   {t:'~8:00',z:'PM MT',c:C.fly,title:'Lakshmi lands',sub:'Exact flight TBC',tags:[['ver','TBC']],
+    why:'First in, about half an hour before the car is ready.',
+    blocks:[['Do',['Share the flight number in the group chat','Meet Rohit at the Avis counter at 8:30']]]},
+   {t:'8:23',z:'PM',c:C.fly,title:'Rohit lands (DL 445)',sub:'Lakshmi is already in',tags:[['done','Booked']],
+    why:'If you’re hungry, the simplest meal is airside, before you leave the secure area. Which concessions stay open late on Christmas Eve is unverified.',
+    blocks:[]},
+   {t:'8:30',z:'PM',c:C.drive,title:'Pick up the Avis SUV',sub:'Mazda CX-50 or similar, AWD · $459.75 due at the counter',tags:[['done','Booked · time final']],
+    why:'Do a quick check before driving off: it’s the car for about 720 winter miles.',
+    blocks:[['Do',['Add every driver to the contract','Tell the counter you plan to return it about 3:20 PM on Dec 28, and ask if early return changes the price','Check for an ice scraper and the tire tread, and photograph any damage']],
+            ['Backup','alt',['The Enterprise sedan hold (9:00 PM) is cancelled before Dec 24, so there’s only one counter tonight.']]]},
+   {t:'9:15',z:'PM',c:C.food,title:'Rohit and Lakshmi eat while waiting',sub:'Christmas Eve: nothing near the airport is verified open late',tags:[['ver','Call ahead']],
+    why:'There’s over an hour before Vaishu lands. Keep it close to the airport.',
+    blocks:[['Food',['Quick: airside, right after landing, or a drive-through near the airport (Christmas Eve hours unverified)','A real dinner is possible but tight: Adelaide (Le Meridien, 131 S 300 W, 15 min) does Christmas Eve 5–9:30 PM, $95, 801-658-4600 (Salt Lake Tribune). It only works with a 9:15 table and an on-time DL 445.']],
+            ['Watch','warn',['Leave for the terminal by 10:20 whatever happens']]]},
+   {t:'9:20',z:'PM',c:C.city,title:'Bonus: a quick look at the Temple Square lights',sub:'Lights to 10 PM, free · about 15 min from the airport',tags:[['done','Verified hours'],['opt','First to cut']],
+    ph:'lights',links:['tsq'],
+    exp:'Ten acres of gardens and plazas around the temple, with the trees wrapped in lights. It’s flat and paved, and 30 minutes is enough.',
+    why:'The new route never spends an evening in Salt Lake City, so this is the only window for the lights. It suits Rohit and Lakshmi, not Vaishu, who is still in the air.',
+    blocks:[['Know',['Lights run 6–8 AM and 4:30–10 PM. The visitors’ center is open to 9 PM on Dec 24.']],
+            ['Drop first','alt',['Skip it if DL 445 is late, if it’s snowing, or if you’d rather eat sitting down']]]},
+   {t:'10:35',z:'PM',c:C.fly,title:'Vaishu lands · JetBlue B6 247',sub:'BOS 6:59 PM → SLC 10:35 PM · booked',tags:[['done','Booked']],
+    why:'Allow 20–30 minutes for deplaning and any bag, then meet at the arrivals curb.',
+    blocks:[['Watch','warn',['If B6 247 is badly delayed, Rohit and Lakshmi check in first; one driver goes back (5 min each way)']]]},
+   {leg:'<b>About 5 min</b> to the airport hotels on Wright Brothers Dr / Admiral Byrd Rd'},
+   {t:'~11:15',z:'PM',c:C.rest,title:'Check in: Homewood Suites SLC Airport',sub:'One night · 24-hour front desk · parking and breakfast included',tags:[['book','Vaishu to book']],
+    ph:'airport',links:['hilton'],
+    exp:'A suite hotel minutes from the terminal, booked for one thing: a quick, warm sleep after Vaishu lands. The sofa bed lets three adults spread out, and the hot breakfast fuels the drive south.',
+    why:'Breakfast is included in the rate (Expedia). Ask at check-in what time it starts on Christmas morning, and whether the lobby shop sells picnic food.',
+    blocks:[]}
+  ],
+  planB:['Any flight very late: the hotel has 24-hour check-in, and the car is already in hand.','Light snow showers late tonight need no change.'],
+  night:'Homewood Suites SLC Airport, 5 min from the terminal.'},
+
+ {id:'d25', badge:'Fri Dec 25 · Christmas Day', title:'South to Zion: up the canyon in our own car', stats:['Springdale 51° / 27°','Sunset 5:21','Plan 5 h 50 + 90-min picnic'],
+  rh:{anchor:'Zion Canyon Scenic Drive in our own car, about 4:20–5:30 PM', second:'Christmas dinner in Springdale, about 6:15', slow:'The 90-minute picnic at Fillmore, then nothing after dinner', drop:'The top half of the canyon: turn around at Zion Lodge instead of Temple of Sinawava'},
+  line:'This is the last day until Jan 3 that private cars can drive the canyon, because the holiday shuttle starts tomorrow. It’s also the trip’s longest drive, so the canyon is all there is this afternoon. Running 45 minutes late you’d still reach Zion Lodge before sunset, and tomorrow’s shuttle covers the whole canyon again, so nothing is lost for good.',
+  maps:[['Airport → Springdale', MAPS('Homewood Suites by Hilton Salt Lake City Airport','Springdale, UT','Fillmore, UT')],['Springdale → Temple of Sinawava', MAPS('Springdale, UT','Temple of Sinawava, Zion National Park')]],
+  stops:[
+   {t:'8:15',z:'AM',c:C.rest,title:'Breakfast, and buy the picnic lunch',sub:'Check UDOT over coffee · on the road at 9:00',tags:[['ver','Christmas breakfast time: confirm']],
+    links:['udot','zion_cond'],
+    why:'Buy today’s lunch here: sandwiches, fruit, snacks and drinks. No lunch stop on I-15 is verified open on Christmas Day, so the picnic doesn’t depend on one.',
+    blocks:[['Do',['UDOT Traffic for I-15 south','Buy the picnic and water at the hotel','No dinner table confirmed yet? Call Spotted Dog again when it opens at noon: 435-772-3244']],
+            ['Plan B','alt',['Slept badly? Leave at 9:30 and the canyon drive ends at Zion Lodge']]]},
+   {leg:'<b>Google: 2 h–2 h 30 · 150 mi</b> to Fillmore on I-15 · plan 2 h 45'},
+   {t:'~11:45',z:'AM',c:C.food,title:'Fuel, stretch and picnic: Fillmore',sub:'90 minutes, about 11:45–1:15 · lunch bought this morning',tags:[['ver','Christmas Day hours unverified']],
+    why:'A real break near the halfway point. Fill the tank first, walk around, then eat in the warm car or anywhere sheltered.',
+    blocks:[['Drop first','alt',['The only slack on this drive: cut lunch to 45 minutes and you gain 45 minutes of daylight in the canyon']]]},
+   {leg:'<b>Google: 2 h 10–2 h 50 · 163 mi</b> to Springdale on I-15 and UT-9 · plan 3 h 05. All day: 311 mi, 4 h 10–5 h 10 on Google, plan 5 h 50.'},
+   {t:'~4:20',z:'PM',c:C.park,title:'Zion Canyon Scenic Drive, in our own car',sub:'Springdale → Temple of Sinawava, 8.8 mi, about 35 min each way · sunset 5:21',tags:[['done','Must-do · anchor'],['done','Cars allowed Dec 25 (NPS)'],['sun','Last light high on the walls']],
+    ph:'patri',links:['zion_shuttle','zion_cond'],
+    exp:'A narrow road along the Virgin River between walls of red and white sandstone. Pull over at the Court of the Patriarchs, pass Zion Lodge, and turn around at the Temple of Sinawava, where the canyon closes in. The canyon floor falls into shade well before sunset; look up for the color.',
+    why:'NPS lists no shuttle Nov 29–Dec 25 and a holiday shuttle Dec 26–Jan 2. While it runs, private cars are barred from this road at all hours (Zion Lodge guests may drive as far as the lodge). So drive straight here and check in afterwards.',
+    blocks:[['Do',['Pay $35 per car at the entrance, valid 7 days','Stop only in marked pullouts and lots']],
+            ['Watch','warn',['NPS can close the road for a while when parking fills up','If you arrive after about 5:00, go only as far as Zion Lodge (5.3 mi, 12 min)']],
+            ['Drop first','alt',['Everything past Zion Lodge. Tomorrow’s shuttle goes all the way up.']]]},
+   {t:'~5:45',z:'PM',c:C.rest,title:'Check in and warm up',sub:'Montclair at Zion, Springdale',tags:[['book','Book first: 2 left']],
+    why:'Bags in, hot shower, half an hour of nothing.',blocks:[]},
+   {t:'6:15',z:'PM',c:C.food,title:'Christmas dinner: Spotted Dog, Springdale',sub:'At Flanigan’s · open noon–8 PM on Christmas Day · 435-772-3244',tags:[['done','Verified open Christmas'],['book','Call for a table']],
+    ph:'springnight',links:['spotted'],
+    exp:'A sit-down restaurant at Flanigan’s, on Springdale’s one main street under the cliffs.',
+    why:'It’s the Springdale dinner that fits the clock. Online it had only 1:15 and 1:30 PM left for three (checked Dec 21), so an evening table takes a phone call. Its listing says walk-ins are welcome and carry-out is available.',
+    blocks:[['Safety net',['Cordwood at Zion Mountain Ranch showed Christmas tables for three at 5:45, 6:00, 7:15 and 7:30 PM (OpenTable, Dec 21). Book 7:15 now and cancel it if Spotted Dog says yes. Check its cancellation terms first.','It’s 35 min each way through the tunnel and down the switchbacks in the dark, so it’s the backup, not the plan']],
+            ['Worth a call',['Red Rock Grill in Zion Lodge serves a Christmas menu 11 AM–8 PM, $49 plus tax and tip, reservations required. Online it had no table for three at any time (Dec 21). Ask about cancellations: 435-772-7760']],
+            ['Avoid','warn',['Bit & Spur is closed Dec 15–27, and Zion Pizza & Noodle is closed for two months']]]}
+  ],
+  planB:['Snow leaving SLC: go anyway at a slower pace, cut the picnic to 45 minutes, and drive the canyon only to the Lodge.','I-15 closed or chain controls: stay in SLC tonight (Temple Square lights to 10 PM), drive to Bryce on Dec 26, and Zion drops off the trip. The Springdale room is non-refundable.','No dinner table anywhere: Spotted Dog carry-out, or the rest of the picnic. Buy a little extra this morning.'],
+  night:'Springdale: Montclair at Zion.'},
+
+ {id:'d26', badge:'Sat Dec 26', title:'A slow Zion morning, then east to Bryce', stats:['Zion floor 55°','Shuttle’s first day','Drive: plan about 2 h 25'],
+  rh:{anchor:'The shuttle up the canyon and the Lower Emerald Pool walk, 9:30–11:45 AM', second:'Canyon Overlook, 1 mile round trip', slow:'A 90-minute ranch lunch at Cordwood, 1:30–3:00 PM', drop:'Canyon Overlook. Skipping it puts you at Bryce about 4:00, in time for a first sunset'},
+  line:'One easy walk, one short viewpoint if there’s parking, a long lunch, then the scenic way to Bryce through the tunnel. Running 45 minutes late only costs the viewpoint.',
+  maps:[['Springdale → Cordwood → Ruby’s Inn', MAPS('Zion Canyon Visitor Center','Ruby\u2019s Inn, Bryce Canyon City, UT','Zion Mountain Ranch, Mt Carmel, UT')]],
+  stops:[
+   {t:'8:30',z:'AM',c:C.food,title:'Breakfast and check out',sub:'Springdale café · hours in holiday week unverified',tags:[['ver','Verify']],
+    why:'The room rate doesn’t list breakfast. Pack the car now so you don’t come back to town.',blocks:[]},
+   {t:'9:30',z:'AM',c:C.park,title:'Zion shuttle and the Lower Emerald Pool',sub:'Shuttle stop 5, Zion Lodge · 1.2 mi round trip, paved, 131 ft of climb · 1–2 h (NPS)',tags:[['done','Must-do · anchor'],['done','Shuttle runs (NPS)']],
+    ph:'zion',links:['pool','zion_shuttle'],
+    exp:'Park by the Visitor Center, ride up the canyon, and walk a paved path from the Lodge to an alcove where water drips off the cliff into a small pool. In winter the drips can freeze into icicles, and NPS warns the path may be icy.',
+    why:'It’s the most Zion for the least effort, and it leaves time for lunch. The climbing is gentle.',
+    blocks:[['Know',['Free, no ticket. Buses every 5–10 minutes; first one 8:00 AM, last one up 4:30 PM','It’s about 45 minutes to the last stop']],
+            ['Swap',['Riverside Walk from stop 9: flat, concrete, 1 mi each way, to the mouth of the Narrows. It takes the longer bus ride, so it replaces both the pool and Canyon Overlook.','Watchman Trail from the Visitor Center: 3.3 mi, about 480 ft, about 2 h, can be muddy or icy']],
+            ['Skip','warn',['Scout Lookout and Angels Landing. Scout alone is 3–4 strenuous hours, which is the whole day. Past it needs a permit from the day-before lottery ($6 to apply, $3 per person).']]]},
+   {t:'~11:50',z:'AM',c:C.drive,title:'Up the switchbacks and through the tunnel',sub:'UT-9 east · 16 min, 6.1 mi to the overlook',tags:[['done','SUV fits, no permit']],
+    ph:'tunnel',links:['zion_cond','udot'],
+    exp:'The road climbs in switchbacks to a 1.1-mile tunnel cut through the cliff in 1930, then comes out among pale, rippled slickrock that looks like a different park.',
+    why:'The limits are 7 ft 10 in wide and 11 ft 4 in tall, so the CX-50 goes through like any car. No stopping inside.',
+    blocks:[['Watch','warn',['It can close for snow, ice or rockfall. Check the conditions page before you leave the hotel.']]]},
+   {t:'~12:10',z:'PM',c:C.park,title:'Canyon Overlook, if there’s a parking spot',sub:'1 mi round trip, 154 ft · just past the tunnel’s east end · NPS says 1–2 h',tags:[['opt','Easy secondary'],['opt','First to cut']],
+    ph:'overlook',links:['overlook','zion_cond'],
+    exp:'Rock steps with handrails, a short ledge under an overhang, then a fenced edge looking straight down lower Zion Canyon. It’s the biggest view in the park for one mile of walking.',
+    why:'NPS says parking here is extremely limited. Look once as you come out of the tunnel. If it’s full, keep driving: ask Cordwood to seat you early (it had tables from 12:30) and Bryce gets a sunset.',
+    blocks:[['Watch','warn',['Shaded steps can hold ice; use the traction devices']]]},
+   {t:'1:30',z:'PM',c:C.food,title:'Slow lunch at Cordwood, Zion Mountain Ranch',sub:'9065 UT-9, Mt Carmel · on the way · 4.6 on OpenTable',tags:[['done','Tables open 12:30–1:30 (Dec 21)'],['book','Reserve']],
+    links:['cordwood'],
+    exp:'The restaurant of a working ranch east of the park, cooking from its own gardens and greenhouses.',
+    why:'It’s the only good sit-down stop we could verify between Zion and Bryce, and it’s right on the road.',blocks:[]},
+   {t:'3:00',z:'PM',c:C.drive,title:'Drive to Bryce',sub:'UT-9 → US-89 → UT-12',tags:[],
+    links:['udot'],
+    exp:'Open ranch country up US-89, then the first red hoodoos of Red Canyon on UT-12.',
+    why:'',blocks:[]},
+   {leg:'<b>Google: 1 h 29 · 67 mi</b> Cordwood → Ruby’s Inn · plan 1 h 50, arriving by about 4:50 while it’s still light. Whole day from Springdale: 83.5 mi, 1 h 50–2 h on Google, plan about 2 h 25.'},
+   {t:'~4:50',z:'PM',c:C.rest,title:'Check in at Ruby’s Inn',sub:'Two nights · 10 min from the rim · sunset 5:17',tags:[['done','Slack']],
+    ph:'rubys',links:['rubys'],
+    exp:'A sprawling, rustic lodge complex just outside the park entrance, with a general store, restaurants and winter gear rental on site.',
+    why:'If you arrive by 4:30, drop the bags and go straight to Sunset Point. If not, tomorrow has the sunset anyway.',blocks:[]},
+   {t:'6:15',z:'PM',c:C.food,title:'Dinner at Ruby’s',sub:'Cowboy’s Buffet, 6:30 AM–8:30 PM in winter, no reservations (Ruby’s own site)',tags:[['done','Open daily']],
+    links:['rubys_dine'],
+    why:'',blocks:[]}
+  ],
+  planB:['Tunnel or UT-9 closed: drive around on I-15 and UT-20, 145 mi, 2 h 10–2 h 50 on Google. Leave Springdale by 1:00.','Shuttle packed on its first day: walk the Pa’rus Trail from the Visitor Center instead, no bus needed.','Ice everywhere: skip both walks, ride the shuttle for the view, and take the long lunch.'],
+  night:'Ruby’s Inn, night 1 of 2.'},
+
+ {id:'d27', badge:'Sun Dec 27', title:'Bryce, all day, nothing else', stats:['Bryce 40° / 15°','Sunset 5:17','No long drive'],
+  rh:{anchor:'Queens Garden + Navajo Loop (Two Bridges side), 10:00 AM–1:00 PM', second:'The rim at sunset, 4:30–5:17 PM', slow:'About 2:30–4:15 PM: nap, hot drinks, nothing', drop:'The dark-sky hour, then the Navajo half of the hike'},
+  line:'The whole trip is built around this day. Down among the hoodoos in late-morning sun, a long lunch, an empty afternoon, then sunset ten minutes away and the week’s longest dark window. Forty-five minutes late changes nothing.',
+  maps:[['Ruby’s Inn → Sunrise Point', MAPS('Ruby\u2019s Inn, Bryce Canyon City, UT','Sunrise Point, Bryce Canyon National Park')]],
+  stops:[
+   {t:'7:43',z:'AM',c:C.park,title:'Bonus: sunrise at Sunrise Point',sub:'Only if someone’s awake anyway',tags:[['opt','Bonus only']],why:'Nothing depends on it.',blocks:[]},
+   {t:'9:00',z:'AM',c:C.rest,title:'Breakfast, then rent traction devices',sub:'Breakfast is in the room rate · Winter Activity Center 9 AM–6 PM daily',tags:[['done','Open daily (Ruby’s)']],
+    links:['rubys'],
+    why:'Yaktrax are $10 a day, or $7 after 1 PM. If you bought your own for Zion, skip this.',blocks:[]},
+   {t:'10:00',z:'AM',c:C.park,title:'Queens Garden + Navajo Loop (Two Bridges)',sub:'2.9 mi, about 600 ft back up to the rim, 2–3 h (NPS)',tags:[['done','Must-do · anchor'],['done','Two Bridges side open'],['book','Traction devices']],
+    ph:'hike',links:['nps_hikes','nps_cond','nps_winter'],
+    exp:'The day you go down among the hoodoos instead of looking at them. The trail drops off the rim and winds between the spires and through short tunnels in the rock, past Queen Victoria and Thor’s Hammer. Expect packed snow and ice, and a slow, steep climb out at 8,000 ft.',
+    why:'Start at Sunrise Point and take Queens Garden down, the gentler way in. Link to the Navajo Loop and climb out on the Two Bridges side to Sunset Point, then walk 0.5 mi of rim back to the car.',
+    blocks:[['Know',['The Wall Street side of the Navajo Loop is closed for winter, and so is the Bryce Point–Peekaboo connector (NPS)','NPS recommends traction devices on every winter hike']],
+            ['Watch','warn',['8,000 ft: take the climb out slowly']],
+            ['Drop first','alt',['Queens Garden only, out and back from Sunrise Point (about 1.8 mi). You keep the hoodoos and skip the switchbacks.']]]},
+   {t:'1:00',z:'PM',c:C.food,title:'Lunch at Ruby’s, 90 min',sub:'Canyon Diner, 11:30 AM–7 PM in winter (Ruby’s own site)',tags:[],links:['rubys_dine'],why:'',blocks:[]},
+   {t:'2:30',z:'PM',c:C.rest,title:'The empty afternoon',sub:'About 2:30–4:15 · nap, hot drinks, general store',tags:[['done','Slack']],
+    why:'Leave it empty if you can.',
+    blocks:[['Only if you’re restless',['Ice skating at Ruby’s Ice Ribbon: $7 with skates, hours vary','Drive toward Rainbow Point, if the road past mile 3 is open']]]},
+   {t:'4:30',z:'PM',c:C.park,title:'Bryce rim at sunset · Sunset Point',sub:'8,000 ft · sunset 5:17 · about 40°F and falling fast',tags:[['sun','Best light 4:30–5:17'],['done','Must-do']],
+    ph:'sunset',links:['nps_view','nps_cond'],
+    exp:'A short walk from the parking lot to an overlook on the rim. Below is the Bryce Amphitheater, a bowl of orange and white hoodoos with snow in the cracks. No hiking needed: the challenge is the cold and the icy path.',
+    why:'The amphitheater faces east, so at sunset the hoodoos hold the last glow while the rim behind you goes dark.',
+    blocks:[['Watch','warn',['It gets much colder within minutes of sunset. Keep the car close.']]]},
+   {t:'5:45',z:'PM',c:C.food,title:'Dinner at Ruby’s',sub:'Cowboy’s Buffet, to 8:30 PM',tags:[['done','Open daily']],why:'',blocks:[]},
+   {t:'7:15',z:'PM',c:C.park,title:'My idea: the dark-sky hour',sub:'Any time 6:45–9:55 PM, before the 81% moon rises at 9:57 · free',tags:[['opt','My idea'],['opt','First to cut']],
+    ph:'stars',links:['nps_astro'],
+    exp:'No program needed: park, switch every light off and give your eyes 20 minutes to adjust. It’s the coldest hour of the trip, so stay close to the car.',
+    why:'Bryce is an International Dark Sky Park, and tonight’s moonless window is three hours long, against two on Saturday.',
+    blocks:[['Watch','warn',['About 15°F overnight. Ten minutes outside, then back in the car to warm up.']]]},
+   {t:'9:30',z:'PM',c:C.rest,title:'Pack the car tonight',sub:'So tomorrow is only breakfast and go',tags:[],why:'',blocks:[]}
+  ],
+  planB:['Ice on the trails: walk the rim only, Sunrise Point to Sunset Point (0.5 mi).','Clouds at sunset: go anyway. Flat light on snowy hoodoos still works.','Storm: the park road stays open to the main overlooks first (NPS). Check tomorrow’s road before bed, and move the departure to 9:00.'],
+  night:'Ruby’s Inn, night 2 of 2.'},
+
+ {id:'d28', badge:'Mon Dec 28', title:'North to the airport, with the buffer intact', stats:['Leave 9:30, 10:00 at the latest','270 mi · plan 5 h 05','Terminal by 4:00'],
+  rh:{anchor:'The drive. Every flight home depends on it.', second:'None', slow:'8:30–9:30 AM: breakfast at Ruby’s', drop:'The lunch stop shrinks to a drive-through; the sunrise bonus goes before that'},
+  line:'Aim for 9:30. Leaving at 10:00 still works, but only with lunch to go. At 10:30, any stop at all misses the 4:00 PM deadline.',
+  maps:[['Ruby’s Inn → SLC airport', MAPS('Ruby\u2019s Inn, Bryce Canyon City, UT','Salt Lake City International Airport')]],
+  stops:[
+   {t:'7:43',z:'AM',c:C.park,title:'Bonus: one last sunrise on the rim',sub:'10 minutes away',tags:[['opt','Bonus only']],why:'Nothing depends on it. Be back by 8:30.',blocks:[]},
+   {t:'8:30',z:'AM',c:C.rest,title:'Breakfast, check out',sub:'Check UDOT for UT-20 and I-15',tags:[],links:['udot'],why:'',blocks:[]},
+   {t:'9:30',z:'AM',c:C.drive,title:'Leave Bryce',sub:'UT-12 → US-89 → UT-20 → I-15 N · 10:00 is the hard limit',tags:[['book','Hard limit 10:00']],why:'',blocks:[]},
+   {leg:'<b>Google for a 10 AM Monday start: 3 h 40–4 h 30 · 270 mi</b> · plan 5 h 05. If UT-20 is snowy, take US-89 north to I-70 and leave by 9:00.'},
+   {t:'~12:00',z:'PM',c:C.food,title:'Lunch and fuel in Fillmore, 45 min',sub:'The one day that breaks the 90-minute lunch rule',tags:[['ver','Pick a place on the day']],
+    why:'The 45 minutes leaves 15 to spare at the terminal. A full 90 would miss the 4:00 PM deadline. If you left at 10:00, make it to go.',blocks:[]},
+   {t:'~3:20',z:'PM',c:C.drive,title:'Fuel up and return the car',sub:'Booked to 8:30 PM; early-return terms unverified',tags:[['ver','Verify early return']],
+    why:'Allow 25 minutes for fuel, the return and the walk in.',blocks:[]},
+   {t:'~3:45',z:'PM',c:C.fly,title:'At the terminal',sub:'Deadline 4:00 PM for both flights',tags:[['done','Booked: Rohit'],['done','Set: Lakshmi']],
+    why:'Lakshmi leaves at 5:10 PM. Rohit’s DL 702 leaves at 5:30 PM → BOS 11:58 PM, then the 12:30 AM Logan Express (last bus 1:15 AM).',
+    blocks:[['Vaishu',['Still unbooked. Target mid to late afternoon: the same DL 702 is the best fit found. Anything before about 5:00 PM breaks this drive.']]]}
+  ],
+  planB:['Snow on UT-20: US-89 to I-70, and leave by 9:00.','Storm forecast for Monday: leave Bryce on Sunday after the hike and sleep near the airport. Ruby’s second night will probably be past its refund deadline by then.','Flight disruption: the car is booked until 8:30 PM.'],
+  night:'Home'}
+];
+
+
+/* photos and official links */
+const PH = {"sunset": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bryce_Canyon_With_Snow_%28151711145%29.jpeg/960px-Bryce_Canyon_With_Snow_%28151711145%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 640, "cap": "The Bryce Amphitheater under snow, from the rim", "by": "Mabuss3", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_With_Snow_(151711145).jpeg"}, "hike": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Bryce-Canyon-Nationalpark_Two_Bridges_P4190568.jpg/960px-Bryce-Canyon-Nationalpark_Two_Bridges_P4190568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 1283, "cap": "Two Bridges, on the Navajo Loop’s winter side (April)", "by": "Alexander Migl", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Bryce-Canyon-Nationalpark_Two_Bridges_P4190568.jpg"}, "hog": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Scenic_Byway_12_-_Driving_the_Hogsback_-_NARA_-_7721775.jpg/960px-Scenic_Byway_12_-_Driving_the_Hogsback_-_NARA_-_7721775.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 617, "cap": "Driving the Hogsback on Scenic Byway 12", "by": "A. E. Crane, U.S. Department of Transportation", "lic": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Scenic_Byway_12_-_Driving_the_Hogsback_-_NARA_-_7721775.jpg"}, "stars": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bryce_Canyon_National_Park_under_that_stars.jpg/960px-Bryce_Canyon_National_Park_under_that_stars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 726, "cap": "Hoodoos under the night sky at Bryce (May)", "by": "AnthonyTPope", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_National_Park_under_that_stars.jpg"}, "lights": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Salt_Lake_temple_square_Christmas_lights.jpg/960px-Salt_Lake_temple_square_Christmas_lights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 540, "cap": "Temple Square’s Christmas lights", "by": "Bobjgalindo", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Salt_Lake_temple_square_Christmas_lights.jpg"}, "rubys": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ruby%27s_Inn%2C_Bryce_Canyon_%2821386151056%29.jpg/960px-Ruby%27s_Inn%2C_Bryce_Canyon_%2821386151056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 490, "cap": "Ruby’s Inn, the main lodge (summer)", "by": "Fabio Achilli", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Ruby%27s_Inn,_Bryce_Canyon_(21386151056).jpg"}, "rubys3": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ruby%27s_Inn%2C_Bryce_Canyon_%2821401539942%29.jpg/960px-Ruby%27s_Inn%2C_Bryce_Canyon_%2821401539942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 471, "cap": "Ruby’s Inn from the road (summer)", "by": "Fabio Achilli", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Ruby%27s_Inn,_Bryce_Canyon_(21401539942).jpg"}, "cannon": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Highway_12_Cannonville_Utah.jpg/960px-Highway_12_Cannonville_Utah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 640, "cap": "UT-12 at Cannonville, home of the dome resort. No free-to-use photo of the domes exists", "by": "Bill Golladay", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Highway_12_Cannonville_Utah.jpg"}, "airport": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/06-2021_Salt_Lake_City_International_Airport_02.jpg/960px-06-2021_Salt_Lake_City_International_Airport_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 640, "cap": "The neighborhood: Salt Lake City International Airport’s new terminal, a few minutes from the hotel (June 2021)", "by": "Farragutful", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:06-2021_Salt_Lake_City_International_Airport_02.jpg"}, "zion": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Emerald_Pools_Trail_in_Winter%2C_Zion_Canyon%2C_Zion_National_Park%2C_Utah_%282147528044%29.jpg/960px-Emerald_Pools_Trail_in_Winter%2C_Zion_Canyon%2C_Zion_National_Park%2C_Utah_%282147528044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 1280, "cap": "The Emerald Pools trail in winter", "by": "Ken Lund", "lic": "CC BY-SA 2.0", "page": "https://commons.wikimedia.org/wiki/File:Emerald_Pools_Trail_in_Winter,_Zion_Canyon,_Zion_National_Park,_Utah_(2147528044).jpg"}, "arches": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Delicate_Arch_sunset.jpg/960px-Delicate_Arch_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 540, "cap": "Arches: Delicate Arch at sunset", "by": "Ymaup", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Delicate_Arch_sunset.jpg"}, "care": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Capitol_Reef_-_The_Castle.jpg/960px-Capitol_Reef_-_The_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 387, "cap": "Capitol Reef: the Castle, near the visitor center", "by": "Alan E", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Capitol_Reef_-_The_Castle.jpg"}, "patri": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Court_of_the_Patriarchs_-_55123159737.jpg/960px-Court_of_the_Patriarchs_-_55123159737.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 640, "cap": "The Court of the Patriarchs, on the Scenic Drive", "by": "Andrew Kearns", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Court_of_the_Patriarchs_-_55123159737.jpg"}, "overlook": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Overlook_trail_view_-_Zion_Canyon.jpg/960px-Overlook_trail_view_-_Zion_Canyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 543, "cap": "The view from Canyon Overlook, with February snow", "by": "Óðinn", "lic": "CC BY-SA 2.5 ca", "page": "https://commons.wikimedia.org/wiki/File:Overlook_trail_view_-_Zion_Canyon.jpg"}, "tunnel": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mt_Carmel_Tunnel_through_Zion_National_Park_%283444020064%29.jpg/960px-Mt_Carmel_Tunnel_through_Zion_National_Park_%283444020064%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 640, "cap": "The Zion–Mt Carmel tunnel (April)", "by": "Alex Proimos", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Mt_Carmel_Tunnel_through_Zion_National_Park_(3444020064).jpg"}, "spring": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Springdale%2C_Utah_2.jpg/960px-Springdale%2C_Utah_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 720, "cap": "The neighborhood: Springdale’s main street on a December day", "by": "Ken Lund", "lic": "CC BY-SA 2.0", "page": "https://commons.wikimedia.org/wiki/File:Springdale,_Utah_2.jpg"}, "springnight": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/View_of_the_cliffs_south_from_Sprindale_DSC03538_-_Flickr_-_andrey_zharkikh.jpg/960px-View_of_the_cliffs_south_from_Sprindale_DSC03538_-_Flickr_-_andrey_zharkikh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "w": 960, "h": 720, "cap": "The setting: Springdale at dusk, under the cliffs (April)", "by": "Andrey Zharkikh", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:View_of_the_cliffs_south_from_Sprindale_DSC03538_-_Flickr_-_andrey_zharkikh.jpg"}, "zlodge": {"src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Zion_Lodge_in_Zion_Canyon.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "w": 800, "h": 531, "cap": "Zion Lodge (September)", "by": "Mav", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Zion_Lodge_in_Zion_Canyon.jpeg"}};
+const LK = {"nps_view": ["NPS: Bryce viewpoints", "https://www.nps.gov/brca/planyourvisit/viewpoints.htm"], "nps_cond": ["NPS: current conditions", "https://www.nps.gov/brca/planyourvisit/conditions.htm"], "nps_hikes": ["NPS: day hikes", "https://www.nps.gov/brca/planyourvisit/day-hikes.htm"], "nps_winter": ["NPS: Bryce in winter", "https://www.nps.gov/brca/planyourvisit/winter.htm"], "nps_astro": ["NPS: night sky", "https://www.nps.gov/brca/planyourvisit/astronomyprograms.htm"], "udot": ["UDOT Traffic", "https://udottraffic.utah.gov/"], "tsq": ["Temple Square: Christmas", "https://www.templesquare.org/eng/christmas"], "rubys": ["Ruby’s Inn", "https://www.rubysinn.com/"], "rubys_dine": ["Ruby’s Inn: dining", "https://www.rubysinn.com/restaurant-in-bryce-canyon/"], "hilton": ["Homewood Suites (Hilton)", "https://www.hilton.com/en/hotels/slcathw-homewood-suites-salt-lake-city-airport/"], "clearsky": ["Clear Sky Resorts", "https://clearskyresorts.com/"], "arches": ["NPS: Arches", "https://www.nps.gov/arch/index.htm"], "care": ["NPS: Capitol Reef", "https://www.nps.gov/care/index.htm"], "zion_shuttle": ["NPS: Zion shuttle", "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm"], "zion_cond": ["NPS: Zion conditions", "https://www.nps.gov/zion/planyourvisit/conditions.htm"], "pool": ["NPS: Lower Emerald Pool", "https://www.nps.gov/thingstodo/hike-lower-emerald-pool-trail.htm"], "overlook": ["NPS: Canyon Overlook", "https://www.nps.gov/thingstodo/hike-canyon-overlook.htm"], "spotted": ["Spotted Dog", "https://www.flanigans.com/dining"], "cordwood": ["Cordwood", "https://www.zmr.com/dining/overview/"], "zlodge": ["Zion Lodge", "https://www.zionlodge.com/"], "byway": ["BLM: Grand Staircase-Escalante", "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument"]};
+const photoHTML = k => { const p = PH[k]; return `<figure class="ph"><img src="${esc(p.src)}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async" alt="${esc(p.cap)}"><figcaption>${esc(p.cap)}. Photo: ${esc(p.by)}, ${esc(p.lic)}, <a href="${esc(p.page)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`; };
+const noPhotoHTML = k => `<div class="ph none"><p>No free-to-use photo of this place exists.<br><a href="${esc(LK[k][1])}" target="_blank" rel="noopener">See its own gallery ↗</a></p></div>`;
+const linksHTML = ks => ks && ks.length ? `<div class="links">${ks.map(k => `<a class="btn lk" href="${esc(LK[k][1])}" target="_blank" rel="noopener">${esc(LK[k][0])} ↗</a>`).join('')}</div>` : '';
+const mediaHTML = (s, inner) => {
+  const pic = s.ph ? photoHTML(s.ph) : s.nophoto ? noPhotoHTML(s.nophoto) : '';
+  return `<div class="tmedia${pic ? ' has-ph' : ''}">${pic}<div class="ttext">${s.exp ? `<p class="exp"><b>What to expect.</b> ${s.exp}</p>` : ''}${inner}${linksHTML(s.links)}</div></div>`;
+};
+const NIGHT_LINKS = {d24:[["Homewood Suites","stay-homewood"]], d25:[["Montclair at Zion","stay-montclair"],["Zion Lodge","stay-zlodge"]], d26:[["Ruby’s Inn","stay-rubys"],["the glass dome","stay-dome"]], d27:[["Ruby’s Inn","stay-rubys"]]};
+$('dayNav').innerHTML = DAYS.map(d => `<a href="#${d.id}">${d.badge.split(' · ')[0]}</a>`).join('');
+const blockHTML = b => {
+  const [h, cls, items] = Array.isArray(b[1]) ? [b[0], '', b[1]] : [b[0], b[1], b[2]];
+  return `<div class="dblock ${cls}"><h4>${h}</h4><ul>${items.map(i => `<li>${i}</li>`).join('')}</ul></div>`;
+};
+let tileN = 0;
+$('dayList').innerHTML = DAYS.map(d => `
+  <article class="day" id="${d.id}">
+    <div class="dayhead">
+      <div><div class="daybadge">${d.badge}</div><h3>${d.title}</h3></div>
+      <div class="daystats">${d.stats.map(s => `<span class="fact">${s}</span>`).join('')}</div>
+    </div>
+    <p class="dayline">${d.line}</p>
+    <div class="rhythm">
+      <div class="rh anchor"><b>Anchor</b>${d.rh.anchor}</div>
+      <div class="rh"><b>Easy secondary</b>${d.rh.second}</div>
+      <div class="rh slack"><b>Slow block</b>${d.rh.slow}</div>
+      <div class="rh drop"><b>Drops first if you linger</b>${d.rh.drop}</div>
+    </div>
+    <div class="btnrow">${d.maps.map(m => `<a class="btn" href="${m[1]}" target="_blank" rel="noopener">${m[0]} ↗</a>`).join('')}</div>
+    <div class="tl">${d.stops.map(s => s.leg
+      ? `<div class="leg"><span></span><div class="line">${s.leg}</div></div>`
+      : (() => { const id = 't' + (tileN++); const hasBody = !!(s.why || s.blocks.length || s.ph || s.exp || s.links || s.nophoto); return `
+      <div class="row"><div class="time">${s.t}<small>${s.z}</small></div>
+        <div class="tile" style="--c:${s.c}" data-open="false">
+          <button class="thead" type="button" aria-expanded="false" aria-controls="${id}"${hasBody ? '' : ' disabled'}>
+            <div><div class="ttitle">${s.title}</div><div class="tsub">${s.sub}</div>
+              ${s.tags.length ? `<div class="tags">${s.tags.map(t => `<span class="tag ${t[0]}">${t[1]}</span>`).join('')}</div>` : ''}</div>
+            ${hasBody ? `<span class="chev" aria-hidden="true">▾</span>` : ''}
+          </button>
+          <div class="tbody" id="${id}"><div><div class="tin">
+            ${mediaHTML(s, `${s.why ? `<p class="why-line">${s.why}</p>` : ''}${s.blocks.length ? `<div class="dgrid">${s.blocks.map(blockHTML).join('')}</div>` : ''}`)}
+          </div></div></div>
+        </div></div>`; })()).join('')}
+    </div>
+    <div class="planb"><h4>Plan B</h4><ul>${d.planB.map(p => `<li>${p}</li>`).join('')}</ul></div>
+    <div class="night"><b>Tonight:</b> ${d.night}${(NIGHT_LINKS[d.id] || []).map(l => ` <a class="staylink" href="#${l[1]}">${l[0]}: photo and details ↓</a>`).join('')}</div>
+  </article>`).join('');
+
+const setTile = (tile, open) => {
+  tile.dataset.open = open;
+  tile.querySelector('.thead').setAttribute('aria-expanded', open);
+};
+$('dayList').addEventListener('click', e => {
+  const btn = e.target.closest('.thead');
+  if (!btn || btn.disabled) return;
+  const tile = btn.closest('.tile');
+  setTile(tile, tile.dataset.open !== 'true');
+});
+$('expandAll').addEventListener('click', e => {
+  const open = e.currentTarget.getAttribute('aria-pressed') !== 'true';
+  e.currentTarget.setAttribute('aria-pressed', open);
+  e.currentTarget.textContent = open ? 'Collapse all stops' : 'Expand all stops';
+  $('dayList').querySelectorAll('.tile').forEach(t => { if (!t.querySelector('.thead').disabled) setTile(t, open); });
+});
+
+/* tradeoffs */
+const TR = [
+ {h:'Christmas dinner: Springdale or a sure table', tag:['book','Call first'],
+  a:{t:'Spotted Dog in Springdale (the plan)', items:['Verified open noon–8 PM on Christmas Day, minutes from the hotel, no night driving','No evening table online for three: it needs a phone call, a walk-in, or carry-out']},
+  b:{t:'Cordwood, east of the tunnel', items:['Online tables for three at 5:45, 6:00, 7:15 and 7:30 PM on Dec 21','70 minutes of round-trip driving over dark switchbacks, after the longest drive of the trip','You’d eat there twice: it’s also Saturday’s lunch']},
+  pick:'My take: hold a 7:15 table at Cordwood today, call Spotted Dog, and drop Cordwood if they say yes.'},
+ {h:'Christmas night: in town or inside the canyon', tag:['opt','Vaishu'],
+  a:{t:'Montclair at Zion, Springdale ($202)', items:['2 queens, hot tub on site, parking included; rooms rated 9.8. Only 2 left','Non-refundable']},
+  b:{t:'Zion Lodge, inside the park ($416)', items:['Wake up under the canyon walls, steps from the Emerald Pools trail. 2 queens, 5 left, non-refundable','Guests may drive to the lodge even while the shuttle runs','$214 more, about $71 each. Red Rock Grill is on the property, but a room doesn’t guarantee a Christmas table']},
+  pick:'My take: Montclair. You’d arrive at the lodge after dark and leave by late morning, so most of the premium goes unused.'},
+ {h:'Bryce nights: Ruby’s, its cheaper sister, or a glass dome', tag:['book','Vaishu'],
+  a:{t:'Ruby’s Inn for both nights ($483)', items:['2 queens, breakfast and parking, dinner and gear rental on site, 10 minutes to the rim','Bryce View Lodge, across the road and run by Ruby’s, is $321 with breakfast: $54 less each, plainer rooms (8.2)']},
+  b:{t:'Gemini dome on Dec 26, Ruby’s on Dec 27', items:['Only 1 left. $685.40 non-refundable, before tax; about $788 with tax (estimate)','With Ruby’s on Dec 27 ($230) that’s about $1,018: $535 more than Ruby’s twice, or $178 each (estimate)','The dome is gone for Dec 27, the better dark-sky night, and it adds a second check-in']},
+  pick:'My take: Ruby’s both nights. The dome made more sense in the old plan, when Dec 26 was a day on UT-12 past its door.'}
+];
+$('tradeList').innerHTML = TR.map(t => `<article class="tcard"><div class="thd"><h3>${t.h}</h3><span class="tag ${t.tag[0]}">${t.tag[1]}</span></div>
+  <div class="opts"><div class="opt"><h4>A · ${t.a.t}</h4><ul>${t.a.items.map(i => `<li>${i}</li>`).join('')}</ul></div><div class="opt"><h4>B · ${t.b.t}</h4><ul>${t.b.items.map(i => `<li>${i}</li>`).join('')}</ul></div></div>
+  <p class="verdict">${t.pick}</p></article>`).join('');
+
+const DEFER = [
+  ['Arches, Canyonlands and Dead Horse Point','Your number 2 and 3 parks, and the honest loss. With Dec 28 back, Moab does fit on paper: it’s 3 h 30–4 h 30 from SLC on Google. But it’s another 4 h 10–4 h 40 from Bryce, so it only works by cutting Bryce to one sunset, or by crossing Utah on Dec 27 and seeing Arches for an hour at dawn. The shape comparison near the top has both.','Three days based in Moab, ideally in spring: Delicate Arch at sunset, Mesa Arch at sunrise with Grand View Point, then Dead Horse Point.','Arches has no timed-entry reservation in 2026 (NPS). $30 per car at each park, or $55 for the Southeast Utah pass.'],
+  ['Scenic Byway 12 and the Hogsback','It was the anchor of the old Dec 26. Now it would have to share Dec 27 with the Bryce hike, and the drive home from the Hogsback would be in the dark.','The road between Bryce and Capitol Reef, one way, with a night in Boulder or Torrey, once Hell’s Backbone Grill reopens.',''],
+  ['Capitol Reef','It’s your number 5, 121 miles beyond Bryce over the Hogsback and Boulder Mountain. The version that fits moves the Dec 27 night to Torrey, which means leaving Bryce after lunch and reaching the mountain road around dusk.','A Torrey-based day on the way to or from Moab: the scenic drive, then Panorama Point at sunset.','Fully open this week (NPS, Dec 20). $20 per car.']
+];
+const DEFER_PIC = ['arches', 'hog', 'care'];
+const DEFER_LINK = ['arches', 'byway', 'care'];
+$('deferList').innerHTML = DEFER.map((d, i) => { const p = PH[DEFER_PIC[i]]; return `<div class="rule defer"><figure class="dph"><img src="${esc(p.src)}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async" alt="${esc(p.cap)}"><span class="tag book">Future trip</span><figcaption>Photo: ${esc(p.by)}, ${esc(p.lic)}, <a href="${esc(p.page)}" target="_blank" rel="noopener">Commons</a></figcaption></figure><div><b>${d[0]}.</b> ${d[1]}<br><b>The future trip:</b> ${d[2]}${d[3] ? `<br><span class="small muted">${d[3]}</span>` : ''}<div class="links"><a class="btn lk" href="${esc(LK[DEFER_LINK[i]][1])}" target="_blank" rel="noopener">${esc(LK[DEFER_LINK[i]][0])} ↗</a></div></div></div>`; }).join('');
+
+const NOT = [
+  ['Temple Square as a planned stop','The route no longer spends an evening in Salt Lake City. It’s an optional half hour on Dec 24, and that’s all.'],
+  ['Scout Lookout and Angels Landing','3–4 strenuous hours to Scout Lookout alone, in winter, on a morning that also has a drive to Bryce.'],
+  ['Observation Point from the canyon','That trail access is closed (NPS).'],
+  ['Mystic Hot Springs','A detour to Monroe with a fixed booking time, and Dec 28 has no room for either.'],
+  ['Death Valley, Goblin Valley, Bonneville Salt Flats, the Cottonwood ski canyons','All off the route.']
+];
+$('notList').innerHTML = NOT.map(n => `<div class="rule"><span class="ic" aria-hidden="true">×</span><div><b>${n[0]}.</b> ${n[1]}</div></div>`).join('');
+
+/* experiences */
+const EXP = [
+  ['Zion Canyon Scenic Drive in our own car','Fri 25','4:20–5:30 PM, last light on the walls','$35/car park fee','done','Anchor'],
+  ['Christmas dinner in Springdale','Fri 25','6:15 PM','Menu price unverified','book','Call for a table'],
+  ['Zion shuttle + Lower Emerald Pool','Sat 26','9:30–11:45 AM','Shuttle free','done','Anchor'],
+  ['Canyon Overlook','Sat 26','About noon, if there’s parking','In the park fee','opt','First to cut'],
+  ['Ranch lunch at Cordwood','Sat 26','1:30–3:00 PM','$31–50 pp (OpenTable band)','book','Reserve'],
+  ['Queens Garden + Navajo (Two Bridges)','Sun 27','10 AM–1 PM: late morning, after the ice softens','$35/car park fee','done','Anchor'],
+  ['Bryce rim at sunset','Sun 27','4:30–5:17 PM','In the park fee','done','Must-do'],
+  ['Dark-sky hour (Dark Sky park)','Sun 27','6:45–9:55 PM','Free','opt','My idea'],
+  ['Ruby’s Ice Ribbon skating','Sun 27','Afternoon, hours vary','$7 with skates','opt','My idea'],
+  ['Bryce sunrise','Sun 27 / Mon 28','7:43 AM','In the park fee','opt','Bonus only'],
+  ['Clear Sky glass dome night','Sat 26','Dark 6:45–8:40 PM','~$788 with tax (est.)','opt','Splurge · 1 left'],
+  ['Night at Zion Lodge','Fri 25','','$416','opt','Splurge · 5 left'],
+  ['Temple Square lights','Thu 24','9:20–10 PM','Free','opt','Bonus only']
+];
+$('expRows').innerHTML = EXP.map(r => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td class="n">${r[3]}</td><td><span class="tag ${r[4]}">${r[5]}</span></td></tr>`).join('');
+
+const FOOD = [
+  ['Spotted Dog at Flanigan’s','Springdale','Dec 25 dinner','done','Open Christmas','Noon–8 PM on Dec 25. Online: only 1:15 and 1:30 PM left for three (Dec 21). Walk-ins welcome, carry-out available · 435-772-3244'],
+  ['Cordwood, Zion Mountain Ranch','Mt Carmel, east of the tunnel','Dec 26 lunch · Dec 25 backup dinner','done','Tables open','Dec 26 lunch 12:30–1:30 PM; Dec 25 at 5:45, 6:00, 7:15 and 7:30 PM (OpenTable, Dec 21)'],
+  ['Red Rock Grill, Zion Lodge','Inside Zion Canyon','Dec 25, if a table frees up','ver','Full online','Christmas menu 11 AM–8 PM, $49 adults plus tax and tip, reservations required. No online table for three at any time (Dec 21) · 435-772-7760'],
+  ['Scout Bar & Grill, Red Cliffs Lodge','Springdale','Last resort','ver','Verify','3:00 and 3:30 PM left for three on Dec 25. 3.3 stars'],
+  ['Oscar’s, MeMe’s, Camp Outpost, Wild Thyme','Springdale','Dec 25–26','ver','Call','Holiday hours not confirmed'],
+  ['Bit & Spur · Zion Pizza & Noodle','Springdale','—','book','Closed','Bit & Spur is closed Dec 15–27; Zion Pizza is closed for two months'],
+  ['Picnic from Homewood','Fillmore, on I-15','Dec 25 lunch','done','No booking','Nothing on I-15 is verified open on Christmas Day'],
+  ['Ruby’s Cowboy’s Buffet','Bryce Canyon City','Dinner Dec 26 and 27','done','Verified','6:30 AM–8:30 PM daily in winter, no reservations (Ruby’s own site) · (435) 834-5341'],
+  ['Ruby’s Canyon Diner','Bryce Canyon City','Dec 27 lunch','done','Verified','11:30 AM–7 PM in winter (Ruby’s own site)'],
+  ['Ruby’s coffee shop','Bryce Canyon City','Any morning','done','Verified','6 AM–5 PM (Ruby’s own site)'],
+  ['Adelaide Urban Brasserie','Downtown SLC','Dec 24, optional','done','Verified','Christmas Eve 5–9:30 PM, $95/adult, reservations: 801-658-4600 (SL Tribune)'],
+  ['Airside or drive-through near the airport','SLC airport','Dec 24 default','ver','Verify','No late Christmas Eve hours were confirmed for anything near the airport']
+];
+$('foodRows').innerHTML = FOOD.map(r => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="tag ${r[3]}">${r[4]}</span></td><td>${r[5]}</td></tr>`).join('');
+
+/* stays */
+const XP = 'https://www.expedia.com/.h';
+const AB = (id, a, b) => `https://www.airbnb.com/rooms/${id}?check_in=${a}&check_out=${b}&adults=3`;
+const NIGHTS = [
+ {h:'Thu Dec 24 · near the airport', need:'One night. Check in about 11:15 PM after Vaishu lands, out by 9:00 AM, breakfast before the drive south. Unchanged from round 4; prices read Dec 21.',
+  win:'Hotel', why:'For a seven-hour sleep after an 11 PM arrival, a 24-hour front desk beats a lockbox: if B6 247 runs late, nobody is chasing a host. The best hotel costs about the same as the best Airbnb, includes breakfast and parking, and cancels free until Dec 23. The Airbnb is non-refundable, and its extra rooms go unused on a sleep-only night.',
+  rows:[
+   ['Homewood Suites by Hilton SLC Airport','Hotel','$136','Rate + taxes and fees (Expedia). Parking and breakfast included','Studio suite: 1 king + 1 double sofa bed, kitchenette. 5 min from the terminal; hot breakfast before the long drive (Christmas service: confirm). 9.2','Free until Dec 23',XP+'30440354.Hotel-Information?chkin=2026-12-24&chkout=2026-12-25&rm1=a3',1],
+   ['Hilton Garden Inn SLC Airport','Hotel','$127','Rate + taxes and fees (Expedia). Parking included; breakfast extra, about $17.40 each','2 queens, 9.2 (1,005). The swap if you’d rather have two queens than a sofa bed; breakfast for three adds about $52','Free until Dec 23',XP+'5248465.Hotel-Information?chkin=2026-12-24&chkout=2026-12-25&rm1=a3'],
+   ['Hyatt Place SLC Airport','Hotel','$121','Rate + taxes and fees (Expedia). Parking and breakfast not checked','Cheapest well-rated hotel, 8.8 (1,481)','Check when booking',XP+'2768947.Hotel-Information?chkin=2026-12-24&chkout=2026-12-25&rm1=a3'],
+   ['“Charming Family/group-stay Condo”','Airbnb','$135.16','$117 (Airbnb’s rate includes its fees) + $18.16 tax','2 bedrooms (a queen and a floor mattress), 1 bath, washer, free parking. Lockbox self check-in, about 8 min from the airport. 4.67 (488)','Non-refundable',AB('15590010','2026-12-24','2026-12-25')],
+   ['“The Airport Oasis”','Airbnb','$265.70','$230 + $35.70 tax','3 bedrooms, 2 baths, 5 min from the airport. Only 5 reviews (4.8)','Free until Dec 23',AB('1770633471905775306','2026-12-24','2026-12-25')]]},
+ {h:'Fri Dec 25 · Springdale: book this first', need:'One night, arriving after dark on Christmas, leaving by 9 AM. Checked Mon Dec 21, evening. Counts are Expedia’s “We have X left”.',
+  win:'Hotel', why:'Montclair at Zion. It has two queens, a hot tub on site and free parking for $202, and its rooms rate 9.8. The Airbnbs in Springdale start at $299, so they cost more for space we’d barely use, and the cheap ones are out of town, which means a dark drive after Christmas dinner. The catch is that it’s non-refundable with 2 left. Driftwood across the street is the fallback; its free cancellation ends before Tue Dec 22, so it’s effectively non-refundable too.',
+  rows:[
+   ['Montclair at Zion','Hotel','$202','Rate + taxes and fees (Expedia). Parking included; breakfast not listed','Signature room, 2 queens, 300 sq ft. Hot tub on site, area shuttle. Room 9.8, hotel 9.2. <b>2 left</b>; the king suite with sofa bed is $222, 3 left','Non-refundable',XP+'1261964.Hotel-Information?chkin=2026-12-25&chkout=2026-12-26&rm1=a3',1],
+   ['Driftwood Lodge','Hotel','$286','Rate + taxes and fees (Expedia). Breakfast not listed; confirm parking','Premium room, 2 queens, 500 sq ft, mountain view, hot tub on site. 9.4. <b>7 left</b>. The smaller 2-queen room is $263, 1 left','Free before Tue Dec 22',XP+'7134298.Hotel-Information?chkin=2026-12-25&chkout=2026-12-26&rm1=a3'],
+   ['Zion Lodge, inside the park','Lodge','$416','Rate + taxes and fees (Expedia). Parking included; breakfast buffet about $22 each','2 queens, mountain view, steps from the Emerald Pools trail. Guests may drive to the lodge while the shuttle runs. 9.4. <b>5 left</b>','Non-refundable',XP+'120042981.Hotel-Information?chkin=2026-12-25&chkout=2026-12-26&rm1=a3',2],
+   ['Best Western Plus Zion Canyon Inn','Hotel','$332','Rate + taxes and fees (Expedia). Breakfast included','King + sofa bed, 9.6. The best refund terms of the good ones. <b>3 left</b>','Free before Wed Dec 23',XP+'20392518.Hotel-Information?chkin=2026-12-25&chkout=2026-12-26&rm1=a3'],
+   ['Flanigan’s','Hotel','$332','Rate + taxes and fees (Expedia)','King + queen sofa bed, 9.6. Spotted Dog is on site, so dinner is a walk. <b>5 left</b>','Non-refundable',XP+'9608610.Hotel-Information?chkin=2026-12-25&chkout=2026-12-26&rm1=a3'],
+   ['“Under the Eaves” Suite 3, Springdale','Airbnb','$299','Total with taxes (Airbnb)','1,200 sq ft: king, daybed with trundle, twin. Hot tub, breakfast. 20-min walk to the park. 4.87 (15)','Non-refundable',AB('1365601521074209848','2026-12-25','2026-12-26')],
+   ['“North Cottage”, Springdale','Airbnb','$345','Total with taxes (Airbnb)','2 king beds + a sofa, rooftop deck. The most reviews of the ones we compared: 4.91 (322)','Non-refundable',AB('45031009','2026-12-25','2026-12-26')],
+   ['Tiny home, Virgin','Airbnb','$140','Total with taxes (Airbnb)','The cheapest good one, 4.96, but outside town: a dark drive after dinner','Check when booking',AB('892480027336396064','2026-12-25','2026-12-26')]]},
+ {h:'Sat Dec 26 – Mon Dec 28 · Bryce (2 nights)', need:'Two full evenings and an early-ish departure on Dec 28. Totals cover both nights, checked Mon Dec 21, evening.',
+  win:'Hotel', why:'Ruby’s Inn still fits. Breakfast, two dinners, gear rental and the rim are all within 10 minutes, and Dec 28 starts at the front door with no key handover. The best Airbnb, a cottage in Cannonville, saves $143 ($48 each) but adds 20 minutes each way on winter roads, including on the morning of the flights. The real saving is next door: Bryce View Lodge belongs to Ruby’s, includes breakfast, and costs $162 less.',
+  rows:[
+   ['Best Western Plus Ruby’s Inn','Hotel','$483','Both nights, rate + taxes and fees (Expedia). Breakfast and parking included','2 queens, 24-hour desk, restaurants and rentals on site. 10 min to Sunset Point. 8.6 (5,068). One rate shows <b>1 left</b>','Free before Dec 24 or Dec 26, depending on the rate',XP+'2093.Hotel-Information?chkin=2026-12-26&chkout=2026-12-28&rm1=a3',1],
+   ['Bryce View Lodge, part of Ruby’s','Hotel','$321','Both nights, rate + taxes and fees (Expedia). Breakfast and parking included','2 queens, 330 sq ft, across the road from Ruby’s. 8.2','Free before Fri Dec 25',XP+'889918.Hotel-Information?chkin=2026-12-26&chkout=2026-12-28&rm1=a3',3],
+   ['Best Western Plus Bryce Canyon Grand','Hotel','$587','Both nights (Expedia)','Newer rooms across the road, 9.2. The swap if Ruby’s fills','Check when booking',XP+'2570331.Hotel-Information?chkin=2026-12-26&chkout=2026-12-28&rm1=a3'],
+   ['Bryce Country Cabins, Tropic','Hotel','$568','Both nights (Expedia)','Cabins about 15 min from the rim, 8.8','Check when booking',XP+'5385158.Hotel-Information?chkin=2026-12-26&chkout=2026-12-28&rm1=a3'],
+   ['Cottage with full kitchen, Cannonville','Airbnb','$340','Both nights with taxes (Airbnb)','The best Airbnb: 5.0 (334). 2 beds, full kitchen, about 20 min from the rim','Part refund, before check-in only',AB('50444065','2026-12-26','2026-12-28')],
+   ['Cabin with fire pit, Cannonville','Airbnb','$228','Both nights with taxes (Airbnb)','The cheapest that fits: 2 queens, about 20 min out. 5.0, but only 4 reviews','Free before Dec 25',AB('1597564040651161040','2026-12-26','2026-12-28')],
+   ['Adobe Desert Motel, Panguitch','Hotel','$320','Both nights (Expedia)','9.6, but about 30 min from the rim','Check when booking',XP+'124571902.Hotel-Information?chkin=2026-12-26&chkout=2026-12-28&rm1=a3']]},
+ {h:'Sat Dec 26 · the experience swap (scarce)', need:'Optional: a Clear Sky glass dome in Cannonville for the first Bryce night, then Ruby’s for the second. Checked on the resort’s own page on Mon Dec 21, evening, for 3 adults.',
+  win:'Still available', why:'Only for Dec 26, and only one: Gemini, the one dome that sleeps three. For Dec 27 it’s gone, leaving a two-person dome and an eight-person suite at $1,058 or more. The resort shows no tax before checkout, so the total is an estimate.',
+  rows:[
+   ['Clear Sky Resorts: Gemini Sky Dome','Resort','~$788 (est.)','$685.40 non-refundable rate + about 15% tax. The tax is an estimate; Clear Sky shows none','2 queens, sleeps 4. Stars from bed 6:45–8:40 PM. <b>1 left</b>. About 15–20 min from the rim','Non-refundable. The standard rate is $745 before tax: read its terms','https://clearskyresorts.cloudbeds.com/en/reservas/p1uHsC?currency=usd&checkin=2026-12-26&checkout=2026-12-27&adults=3',2],
+   ['Ruby’s Inn, Dec 27 only (pairs with the dome)','Hotel','$230','1 night, rate + taxes and fees (Expedia). Breakfast and parking included','2 queens. <b>3 left</b> at this rate','Free before Sun Dec 27',XP+'2093.Hotel-Information?chkin=2026-12-27&chkout=2026-12-28&rm1=a3']]}
+];
+const pickTag = p => p === 1 ? ' <span class="tag done">Pick</span>' : p === 2 ? ' <span class="tag opt">Memorable</span>' : p === 3 ? ' <span class="tag sun">Budget plan</span>' : '';
+$('nightList').innerHTML = NIGHTS.map(n => `<div class="panel" style="margin-top:16px"><h3>${n.h}</h3><p class="muted small">${n.need}</p>${
+  n.win ? `<p class="note go"><b>${n.win === 'Still available' ? 'Still available.' : `Winner: ${n.win}.`}</b> ${n.why}</p>` : ''}
+  <div class="scroll"><table class="stack"><thead><tr><th>Option</th><th>Type</th><th class="n">True total</th><th>What the total includes</th><th>Fit for this night</th><th>Cancellation</th></tr></thead><tbody>${
+  n.rows.map(r => `<tr><td><a href="${r[6]}" target="_blank" rel="noopener">${r[0]}</a>${pickTag(r[7])}</td><td>${r[1]}</td><td class="n"><b>${r[2]}</b></td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td></tr>`).join('')}</tbody></table></div></div>`).join('');
+
+
+/* stay tiles, built from the NIGHTS rows */
+const STAYS = [
+ {id:'stay-homewood', n:0, r:0, when:'Thu Dec 24', ph:'airport', links:['hilton'], exp:'A suite hotel minutes from the terminal, with a 24-hour desk for the 11 PM arrival. Nothing fancy, and that’s the point: a quick, warm sleep, then the included hot breakfast before the long drive south.'},
+ {id:'stay-montclair', n:1, r:0, when:'Fri Dec 25', ph:'spring', links:[], exp:'A small hotel on Springdale’s main street, with a hot tub for the end of a long driving day. Rooms are compact at 300 sq ft, but you’re only here from dinner to breakfast.'},
+ {id:'stay-rubys', n:2, r:0, when:'Sat Dec 26 – Mon Dec 28', ph:'rubys3', links:['rubys','rubys_dine'], exp:'The classic Bryce base: a big, busy, rustic inn at the park entrance, with restaurants, a general store and gear rental on site. Rooms are plain motel-style, but nothing on Dec 27 is more than 10 minutes away.'},
+ {id:'stay-zlodge', n:1, r:2, when:'Fri Dec 25, the experience swap', ph:'zlodge', links:['zlodge'], exp:'The only hotel inside the canyon, on a wide lawn under the walls. Once the day visitors leave it’s dark and quiet, and in the morning the Emerald Pools trail starts across the road.'},
+ {id:'stay-dome', n:3, r:0, when:'Sat Dec 26, the experience swap', ph:'cannon', links:['clearsky'], exp:'A glass dome by Cannonville with two queen beds under the sky. You get about two dark hours before the moon comes up, and you can watch them from bed.'}
+];
+$('stayTiles').innerHTML = STAYS.map(st => {
+  const r = NIGHTS[st.n].rows[st.r];
+  const inner = `<dl class="kv stayk"><dt>True total</dt><dd><b>${r[2]}</b></dd><dt>Includes</dt><dd>${r[3]}</dd><dt>The room</dt><dd>${r[4]}</dd><dt>Cancellation</dt><dd>${r[5]}</dd></dl><a class="btn primary lk" href="${esc(r[6])}" target="_blank" rel="noopener">See rates and book ↗</a>`;
+  return `<div class="tile" id="${st.id}" style="--c:var(--spruce)" data-open="false">
+    <button class="thead" type="button" aria-expanded="false" aria-controls="${st.id}-b">
+      <div><div class="ttitle">${r[0]}</div><div class="tsub">${st.when} · ${r[1]} · <b>${r[2]}</b></div>${pickTag(r[7]) ? `<div class="tags">${pickTag(r[7])}</div>` : ''}</div>
+      <span class="chev" aria-hidden="true">▾</span>
+    </button>
+    <div class="tbody" id="${st.id}-b"><div><div class="tin">${mediaHTML(st, inner)}</div></div></div>
+  </div>`;
+}).join('');
+$('stayTiles').addEventListener('click', e => {
+  const btn = e.target.closest('.thead');
+  if (btn) setTile(btn.closest('.tile'), btn.closest('.tile').dataset.open !== 'true');
+});
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.staylink');
+  if (a) { const t = document.getElementById(a.hash.slice(1)); if (t) setTile(t, true); }
+});
+
+/* costs */
+const CAR = {V:{label:'Avis AWD SUV', total:459.75}, S:{label:'Enterprise sedan (backup)', total:295.68}};
+const ROHIT = 599.80 + 53;
+const SC = {
+  R:{label:'Practical', lodging:821, lodgeNote:'Homewood $136 + Montclair $202 + Ruby’s $483', parks:70, parkNote:'Zion $35 + Bryce $35', miles:720, sub:'Springdale, then Ruby’s'},
+  B:{label:'Budget', lodging:659, lodgeNote:'Homewood $136 + Montclair $202 + Bryce View Lodge $321', parks:70, parkNote:'Zion $35 + Bryce $35', miles:720, sub:'Ruby’s cheaper sister lodge'},
+  E:{label:'Experience', lodging:1570.21, lodgeNote:'Homewood $136 + Zion Lodge $416 + Gemini dome ~$788.21 (tax estimated) + Ruby’s $230', parks:70, parkNote:'Zion $35 + Bryce $35', miles:750, sub:'Zion Lodge + the dome · estimate'}
+};
+const R4 = {
+  R:{lodging:806.04, lodgeNote:'', parks:35, parkNote:'', miles:760},
+  B:{lodging:695.04, lodgeNote:'', parks:35, parkNote:'', miles:790},
+  E:{lodging:1272.25, lodgeNote:'', parks:35, parkNote:'', miles:790}
+};
+const num = (id, d) => { const v = parseFloat($(id).value); return Number.isFinite(v) && v >= 0 ? v : d; };
+const calc = (key, car, set = SC) => {
+  const s = set[key], c = CAR[car] || CAR.V, miles = s.miles + num('extra',0), mpg = Math.max(num('mpg',30), 1), gas = num('gas',3.09), food = num('food',300);
+  const fuel = miles / mpg * gas;
+  const rows = [
+    ['Rental car', `${c.label} ${money2(c.total)} ÷ 3`, c.total/3],
+    ['Lodging', s.lodgeNote + ' ÷ 3', s.lodging/3],
+    ['Park fees', s.parkNote + ' per car ÷ 3', s.parks/3],
+    ['Fuel', `${Math.round(miles)} mi ÷ ${mpg} mpg × $${gas.toFixed(2)} ÷ 3`, fuel/3],
+    ['Food', 'Ballpark you set', food]
+  ];
+  return {rows, total: rows.reduce((a,r) => a + r[2], 0)};
+};
+const render = () => {
+  const key = $('sc').value in SC ? $('sc').value : 'R', car = $('car').value in CAR ? $('car').value : 'V', ro = $('ro').checked;
+  const {rows, total} = calc(key, car);
+  const all = ro ? rows.concat([['Rohit only', 'Flight $599.80 + Logan Express ~$53', ROHIT]]) : rows;
+  $('perLabel').textContent = (ro ? 'Rohit, all-in' : 'Per person, shared costs') + ' · ' + CAR[car].label;
+  $('perBig').textContent = money2(total + (ro ? ROHIT : 0));
+  const mx = Math.max(...all.map(r => r[2]));
+  $('costRows').innerHTML = all.map(r => `<div class="crow"><div>${r[0]}<small>${r[1]}</small></div><div class="amt">${money2(r[2])}</div><div class="cbar"><div style="width:${r[2]/mx*100}%"></div></div></div>`).join('');
+  const res = Object.keys(SC).map(k => [k, calc(k, car).total + (ro ? ROHIT : 0)]);
+  const smx = Math.max(...res.map(r => r[1]));
+  $('scBars').innerHTML = res.map(([k,v]) => `<div class="bar${k===key?' hl':''}"><div class="lab"><b>${SC[k].label}</b><span>${SC[k].sub}</span></div><div class="v">${money(v)}</div><div class="track"><div class="fill" style="width:${v/smx*100}%"></div></div></div>`).join('');
+  $('bothRows').innerHTML = Object.keys(SC).map(k => { const v = calc(k,'V').total, s = calc(k,'S').total, old = calc(k,'V',R4).total, diff = Math.round(v) - Math.round(old);
+    return `<tr><td><b>${SC[k].label}</b>${k==='R' ? ' <span class="tag done">Default</span>' : ''}${k==='E' ? ' <span class="tag ver">Estimate</span>' : ''}</td><td class="n">${money2(SC[k].lodging/3)}</td><td class="n"><b>${money(v)}</b></td><td class="n">${money(old)} <span class="small muted">(${diff < 0 ? '−' : '+'}$${Math.abs(diff)})</span></td><td class="n">${money(s)}</td><td class="n">${money(v + ROHIT)} / ${money(s + ROHIT)}</td></tr>`; }).join('');
+  const gmx = Math.max(...Object.keys(SC).map(k => calc(k,'V').total));
+  $('glanceBars').innerHTML = Object.keys(SC).map(k => { const v = calc(k,'V').total; return `<div class="bar${k==='R'?' hl':''}"><div class="lab"><b>${SC[k].label}</b><span>Sedan backup: ${money(calc(k,'S').total)} · Rohit adds ${money(ROHIT)}</span></div><div class="v">${money(v)}</div><div class="track"><div class="fill" style="width:${v/gmx*100}%"></div></div></div>`; }).join('');
+  const lmx = Math.max(...Object.values(SC).map(s => s.lodging));
+  $('stayBars').innerHTML = Object.keys(SC).map(k => `<div class="bar${k==='R'?' hl':''}"><div class="lab"><b>${SC[k].label}</b><span>${money2(SC[k].lodging)} total · ${SC[k].sub}</span></div><div class="v">${money(SC[k].lodging/3)}</div><div class="track"><div class="fill" style="width:${SC[k].lodging/lmx*100}%"></div></div></div>`).join('');
+};
+$('costForm').addEventListener('input', render);
+$('costForm').addEventListener('change', render);
+render();
+
+/* packing temps */
+const PT = [
+  ['Salt Lake City','4,230 ft','Dec 24','36–41°','26–28°','Ordinary winter coat weather, with a chance of snow'],
+  ['Springdale and Zion Canyon','3,900–4,300 ft','Dec 25','49–57°','21–33°','The mild one: a fleece by day, a real coat after sunset. Shaded trails can still be icy.'],
+  ['Zion’s east side','about 5,000 ft and up','Dec 26, midday','50°','28°','Windier and cooler at the Canyon Overlook'],
+  ['Bryce rim','8,000–9,100 ft','Dec 26, 27','38–40°','15°','Pack for this one. The overlooks after sunset are the coldest moments of the trip.']
+];
+$('packTemps').innerHTML = PT.map(r => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td>${r[5]}</td></tr>`).join('');
+
+/* checklist */
+const CK = [
+  {h:'Decide and book now', due:'Today or Tue Dec 22', items:[
+    ['mont','Vaishu: book Montclair at Zion for Dec 25 (2 left, non-refundable). Full? Driftwood Lodge, then Best Western Plus'],
+    ['dome','Only if you want it: the Gemini dome for Dec 26 (1 left), then Ruby’s for Dec 27 only'],
+    ['cord1','Hold Cordwood for 3, Fri Dec 25, 7:15 PM, as the Christmas backup. Read the cancellation terms'],
+    ['dog','Call Spotted Dog, 435-772-3244: table for 3 at about 6:15 PM on Christmas Day'],
+    ['red','Call Red Rock Grill, 435-772-7760: any cancellation for 3 on Christmas evening?'],
+    ['bryce','Vaishu: book Ruby’s Inn for Dec 26–28'],
+    ['air','Vaishu: book Homewood Suites SLC Airport for Dec 24'],
+    ['vret','Vaishu: book the Dec 28 return, mid to late afternoon. DL 702 at 5:30 PM is the best fit'],
+    ['lak','Lakshmi: share both flight numbers']]},
+  {h:'Before flying', due:'By Wed Dec 23', items:[
+    ['car','Rohit: cancel the Enterprise backup hold before Thu Dec 24'],
+    ['spikes','Buy traction devices. Zion comes before Ruby’s rentals, so you need them by Dec 26'],
+    ['cord2','Reserve Cordwood for 3, Sat Dec 26, 1:30 PM'],
+    ['offline','Download offline Google Maps: Zion, UT-9, US-89, Bryce'],
+    ['wx','Re-check NWS for SLC (Christmas morning), Zion and Bryce'],
+    ['bus','Rohit: be at the Framingham Logan Express lot before the 2:00 PM bus']]},
+  {h:'On the trip', due:'Night before each drive', items:[
+    ['udot1','Dec 24 night: UDOT for I-15 south'],
+    ['gas1','Dec 25: fill up in Fillmore'],
+    ['zcond','Dec 25 night: NPS Zion conditions for the shuttle, tunnel and trails'],
+    ['trail','Dec 27 morning: ask Ruby’s or the visitor center about trail ice'],
+    ['udot2','Dec 27 night: UDOT for UT-20 and I-15; pack the car'],
+    ['go','Dec 28: leave Bryce at 9:30, never after 10:00'],
+    ['ret','Dec 28: fuel up and return the car about 3:20 PM']]}
+];
+let done = store.get('ss-checks5') || {};
+const ckRender = () => {
+  const ids = CK.flatMap(g => g.items.map(i => i[0]));
+  const n = ids.filter(id => done[id]).length;
+  $('ckCount').textContent = `${n} of ${ids.length} done`;
+  $('ckBar').style.width = (n / ids.length * 100) + '%';
+};
+$('ckGroups').innerHTML = CK.map(g => `<div class="panel cg"><h3>${g.h}</h3><p class="due">${g.due}</p>${
+  g.items.map(i => `<label class="ck${done[i[0]]?' done':''}" for="ck-${i[0]}"><input type="checkbox" id="ck-${i[0]}" data-k="${i[0]}"${done[i[0]]?' checked':''}><span>${i[1]}</span></label>`).join('')}</div>`).join('');
+$('ckGroups').addEventListener('change', e => {
+  const k = e.target.dataset.k; if (!k) return;
+  done[k] = e.target.checked; e.target.closest('.ck').classList.toggle('done', e.target.checked);
+  store.set('ss-checks5', done); ckRender();
+});
+ckRender();
+
+/* unverified */
+const UNV = [
+  'Lakshmi’s flight numbers in both directions (the 5:10 PM departure is set; the 8:00 PM arrival is approximate)',
+  'Vaishu’s Dec 28 return: not booked. Fares were read Dec 21 and move daily',
+  'A Christmas evening table in Springdale: Spotted Dog needs a phone call, and Red Rock Grill had nothing online',
+  'Cordwood’s Christmas menu, price and cancellation terms',
+  'Breakfast in Springdale on Dec 26: no café’s holiday hours are confirmed',
+  'Homewood’s breakfast time on Christmas morning, and what its lobby shop stocks',
+  'Any food or fuel open on I-15 on Christmas Day (Fillmore, Beaver). Pay-at-pump is likely but not confirmed',
+  'Any food open late on Christmas Eve near SLC airport',
+  'Zion Visitor Center on Christmas Day: 8 AM–5 PM is the normal schedule',
+  'How fast Zion’s Visitor Center lot fills on Dec 26, the shuttle’s first day',
+  'Whether the Springdale town shuttle stops near Montclair, and its first departure time',
+  'Whether Driftwood Lodge includes parking; whether either Springdale hotel serves breakfast',
+  'Zion gear shops on Christmas Day, for traction devices',
+  'Hours for Ruby’s Ice Ribbon, and whether Bryce’s road past mile 3 is open on the day',
+  'Queens Garden alone (1.8 mi) is a standard trail-guide figure, not re-read this week',
+  'Clear Sky: the tax on the dome (about 15% estimated) and the standard rate’s refund terms',
+  'Avis: extra-driver fee and early-return terms; the CX-50’s real mpg (30 assumed)',
+  'Airbnb prices are public prices for 3 adults, viewed logged out. Account credits or discounts aren’t reflected',
+  'All lodging prices, room counts and restaurant tables were read Dec 21 and aren’t held'
+];
+$('verifyList').innerHTML = UNV.map(u => `<li>${esc(u)}</li>`).join('');
+
+/* nav highlight */
+const links = [...document.querySelectorAll('#jump a')];
+const secObs = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
+}), {rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section').forEach(s => secObs.observe(s));
+
+addEventListener('claude:export', e => {
+  const rows = DAYS.flatMap(d => d.stops.filter(s => !s.leg).map(s => ({Day:d.badge, Time:`${s.t} ${s.z}`, Stop:s.title.replace(/<[^>]+>/g,''), Details:s.sub, Why:s.why, 'What to expect':s.exp || '', Photo:s.ph ? `${PH[s.ph].cap} (${PH[s.ph].by}, ${PH[s.ph].lic})` : '', Links:(s.links || []).map(k => LK[k][1]).join(' ')})));
+  e.detail.setRows('#dayList', rows);
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
