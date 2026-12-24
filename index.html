@@ -378,6 +378,17 @@ footer li{margin:4px 0}
 </header>
 
 <div class="wrap"><ol class="ribbon" id="ribbon" aria-label="The five days"></ol></div>
+<section class="wrap" aria-label="Today, Thu Dec 24"><div class="panel open" style="margin:18px 0 6px;border:2px solid var(--gold)">
+<h3>Today, Thu Dec 24: travel day, flights on time at 12:30 PM ET</h3>
+<ul>
+<li><b>Rohit, DL 445:</b> BOS gate A15, departs 4:55 PM ET, lands SLC gate A37 about 8:17 PM MT. Seat 32E, checked in. Boston storm in effect (Storm Warning, Flood Watch, Wind Advisory, rain about 3 in, gusts to 55 mph), waivers stand, and BOS had no delay program at noon.</li>
+<li><b>Lakshmi:</b> lands about 8:00 PM MT, flight number still TBC. <b>Vaishu, B6 247:</b> BOS gate C22, departs 6:59 PM ET, lands SLC gate B12 at 10:35 PM MT.</li>
+<li><b>Car:</b> Avis at SLC, 8:30 PM. Pick a CX-50 or another guaranteed AWD car, verify AWD on any similar car, pay on the Venture X, and decline paid upgrades and rental insurance.</li>
+<li><b>Boston parking, still open, nothing booked:</b> SpringHill Suites Revere, $132.19 on SpotHero, if on time; Park Shuttle and Fly, $160 pay at lot, if late; Massport Economy, $185, fallback. Framingham is out.</li>
+<li><b>Buy the Christmas Day picnic supplies today.</b> No shop on the Dec 25 route is confirmed open on the 25th.</li>
+<li><b>Tomorrow at the Ponderosa, late check-in is arranged:</b> a packet with the cabin door code sits in a box by the front door, fill in one paper form and take it to the desk the next day, problems on arrival on 435-689-1406.</li>
+<li><b>Roads:</b> no closures on I-15, UT-9, UT-20 or US-89, fiber work paused Dec 24 to 27. Zion Canyon is by own car on Dec 25, the shuttle returns Dec 26.</li>
+</ul></div></section>
 
 <nav class="jump" aria-label="Sections">
   <div class="wrap" id="jump">
@@ -391,7 +402,7 @@ footer li{margin:4px 0}
 <section id="bookings">
   <div class="sec-head">
     <h2>Bookings</h2>
-    <p class="muted">Stay and car confirmations in one place, checked Wed Dec 23. Tap a code to select it.</p>
+    <p class="muted">Stay and car confirmations in one place, checked Thu Dec 24. Tap a code to select it.</p>
   </div>
   <div class="split">
     <div class="panel">
@@ -401,10 +412,10 @@ footer li{margin:4px 0}
       <div class="panel open">
         <h3>Still open today</h3>
         <ol class="todo">
-          <li><b>Vaishu's flight home.</b> DL 702 at 5:30 PM went from $396.83 on Monday to $510.57 today. <a href="#vaishu">Options below</a></li>
+          <li><b>Vaishu's flight home.</b> Dec 23 evening check, carry-on included: DL 702 nonstop at 5:30 PM, $493.78; Southwest via Denver at 4:50 PM, $439.20; Hartford options from $369.20. Awaiting her pick, nothing booked. <a href="#vaishu">Options below</a></li>
           <li><b>A Christmas dinner table.</b> Call Spotted Dog at <a href="tel:+14357723244">435-772-3244</a>, and hold 7:15 PM at Cordwood</li>
           <li><b>Christmas Day picnic.</b> Pack it, or buy it at the airport on Dec 24. No shop on the route is confirmed open on the 25th</li>
-          <li><b>Late arrival at the Ponderosa.</b> Before 4:00 PM on Thu Dec 24, arrange late or self check-in for about 8:15 PM on Christmas night. The desk is closed all day on Christmas. Call <a href="tel:+14356482700">435-648-2700</a></li>
+          <li><b>Boston parking today.</b> Nothing booked. SpringHill Suites Revere, $132.19 on SpotHero, if on time; Park Shuttle and Fly, $160 pay at lot, if late; Massport Economy, $185, fallback. Framingham is out.</li>
           <li><b>Lakshmi's flight number</b> for the Dec 24 arrival</li>
         </ol>
       </div>
@@ -426,7 +437,7 @@ footer li{margin:4px 0}
     </article>
     <article class="panel person">
       <h4>Rohit <span class="muted">from Boston</span></h4>
-      <dl class="kv"><dt>In</dt><dd><b>DL 445</b>, BOS 4:55 PM ET to SLC 8:23 PM MT, Thu Dec 24</dd><dt>Out</dt><dd><b>DL 702</b>, SLC <b>5:30 PM</b> MT to BOS 11:58 PM ET, Mon Dec 28</dd><dt>Bus</dt><dd>Logan Express from Framingham at 2:00 PM. Back on the 12:30 AM; the last one is 1:15 AM. Parking is first-come: $7 a day plus $9 each way, about $53</dd></dl>
+      <dl class="kv"><dt>In</dt><dd><b>DL 445</b>, BOS 4:55 PM ET to SLC 8:23 PM MT, Thu Dec 24</dd><dt>Out</dt><dd><b>DL 702</b>, SLC <b>5:30 PM</b> MT to BOS 11:58 PM ET, Mon Dec 28</dd><dt>Parking</dt><dd>Boston parking not booked yet. SpringHill Suites Revere, $132.19, if on time; Park Shuttle and Fly, $160 pay at lot, if late; Massport Economy, $185, fallback</dd></dl>
     </article>
     <article class="panel person">
       <h4>Vaishu <span class="muted">from Boston</span></h4>
@@ -904,13 +915,13 @@ const C = {fly:'var(--lake)', city:'var(--gold)', park:'var(--rock)', food:'var(
 const DAYS = [
  {id:'d24', badge:'Thu Dec 24 · Christmas Eve', title:'Land, collect everyone, sleep', ph:'lights', stats:['SLC 36° / 28°','Light snow late: 16%','Last landing 10:35 PM'],
   rh:{anchor:'None, on purpose. Arrivals only.', second:'Food for Rohit and Lakshmi while they wait for Vaishu', slow:'About 9:15–10:15 PM: eat, then wait', drop:'The Temple Square bonus goes first, then dinner becomes takeout'},
-  line:'Lakshmi lands around 8:00, Rohit at 8:23, the car is ready at 8:30, and Vaishu lands at 10:35. The hotel is about ten minutes from the terminal.',
+  line:'Lakshmi lands around 8:00, Rohit at about 8:17, the car is ready at 8:30, and Vaishu lands at 10:35. The hotel is about ten minutes from the terminal.',
   maps:[['Airport → Radisson', MAPS('Salt Lake City International Airport','Radisson Hotel Salt Lake City Airport')]],
   stops:[
-   {t:'2:00',z:'PM ET',c:C.fly,title:'Rohit: Logan Express from Framingham',sub:'At Logan about 2:45 PM',tags:[['done','Plan set']],
-    why:'That leaves just over 2 hours at Logan before a 4:55 PM departure on Christmas Eve.',
-    blocks:[['Do',['Get to the Framingham lot early: parking is first-come','$7/day parking + $9 each way']]]},
-   {leg:'DL 445 · 4:55 PM ET → 8:23 PM MT'},
+   {t:'2:00',z:'PM ET',c:C.fly,title:'Rohit: drive to Logan, parking call',sub:'At Logan about 2:45 PM, gate A15',tags:[['ver','Parking open']],
+    why:'Framingham is out. That leaves just over 2 hours at Logan before a 4:55 PM departure on Christmas Eve.',
+    blocks:[['Do',['SpringHill Suites Revere, $132.19 on SpotHero, covered, if on time','Park Shuttle and Fly, $160 pay at lot, 24/7 shuttle, if running late','Massport Economy, $185, fallback. Nothing is booked yet']]]},
+   {leg:'DL 445 · BOS gate A15, 4:55 PM ET → SLC gate A37, about 8:17 PM MT'},
    {t:'~8:00',z:'PM MT',c:C.fly,title:'Lakshmi lands',sub:'Exact flight TBC',tags:[['ver','TBC']],
     why:'First in, about half an hour before the car is ready.',
     blocks:[['Do',['Share the flight number in the group chat','Meet Rohit at the Avis counter at 8:30']]]},
@@ -978,9 +989,9 @@ const DAYS = [
    {t:'~7:15',z:'PM',c:C.drive,title:'Drive east through the tunnel to the cabin',sub:'Springdale to Zion Ponderosa Ranch Resort · 20 mi · 50 min on Google, plan 1 h',tags:[['done','Booked night']],
     why:'UT-9 climbs through the tunnel to the east entrance, then North Fork Road runs about 5 miles north to the resort, at about 6,500 ft.',
     blocks:[['Watch','warn',['Set the map to <b>Zion Ponderosa Ranch Resort</b>. The listing says Duck Creek Village, but that town is about 1 h 25 from Springdale by another road','Google shows a closure on part of North Fork Road and routes around it. Ask the resort which way to come in','Take the switchbacks slowly: it’s dark, and probably below freezing']]]},
-   {t:'~8:15',z:'PM',c:C.rest,title:'Check in: Cabin Suite at Zion Ponderosa Resort',sub:'Twin Knolls Road · the front desk is closed all day, so check-in must be arranged on Dec 24',tags:[['done','Booked by Lakshmi'],['book','Arrange before 4:00 PM on Dec 24']],
+   {t:'~8:15',z:'PM',c:C.rest,title:'Check in: Cabin Suite at Zion Ponderosa Resort',sub:'Twin Knolls Road · the front desk is closed all day, late check-in arranged',tags:[['done','Booked by Lakshmi'],['done','Late check-in arranged']],
     exp:'A cabin suite at a ranch resort east of the park: a queen and two singles in the bedroom, a king in the living room, one bath, no kitchen, and a shared hot tub. Host Jacob is a Superhost (4.85 from 274 reviews).',
-    why:'Booked by Lakshmi for $144, non-refundable. Nobody will be at the front desk when you arrive. Late or self check-in has to be arranged with the resort before the desk closes at 4:00 PM on Thu Dec 24: 435-648-2700.',
+    why:'Booked by Lakshmi for $144, non-refundable. Nobody will be at the front desk when you arrive, and late check-in is arranged: a packet with the cabin door code sits in a box by the front door, fill in one paper form and take it to the desk the next day. Problems on arrival: 435-689-1406.',
     blocks:[['Front desk','warn',['Thu Dec 24: open 8:00 AM to 4:00 PM only','Fri Dec 25: the front desk and the resort restaurant are closed all day','Emergencies only on Dec 25: 435-689-1406','Eat dinner in Springdale as planned, and buy supplies on Dec 24']]]}
   ],
   planB:['Snow leaving SLC: go anyway at a slower pace, cut the picnic to 45 minutes, and drive the canyon only to the Lodge.','I-15 closed or chain controls: stay in Salt Lake City tonight and drive to Cannonville on Dec 26. Zion drops off the trip, and the $144 Ponderosa night is lost.','No dinner table anywhere: Spotted Dog carry-out, or the rest of the picnic. The resort restaurant is closed. Pack a little extra.'],
@@ -1219,7 +1230,7 @@ const STAYS = [
  {id:'stay-radisson', when:'Thu Dec 24', name:'Radisson Hotel Salt Lake City Airport', total:'$102', kind:'one night', code:'73618484013037', via:'Expedia itinerary', ph:'airport', cap:'Salt Lake City airport, about 10 minutes away',
   about:'Two queen beds and one bath. Free airport shuttle, free parking, a pool and a restaurant.', inn:'After 3:00 PM. The front desk is open 24 hours', out:'Before 12:00 PM', terms:'Booked and confirmed', at:'2177 W North Temple', q:'Radisson Hotel Salt Lake City Airport'},
  {id:'stay-ponderosa', when:'Fri Dec 25', name:'Cabin Suite at Zion Ponderosa Resort', total:'$144', kind:'one night', code:'HMHQRBXYNZ', via:'Airbnb', ph:'tunnel', cap:'The way in: the Zion-Mt Carmel tunnel',
-  about:'A queen and two singles in the bedroom, a king in the living room, one bath, no kitchen, and a shared hot tub. Host Jacob is a Superhost, 4.85 from 274 reviews.', inn:'After 4:00 PM. We arrive about 8:15 PM, so late or self check-in must be arranged before 4:00 PM on Dec 24: 435-648-2700', desk:'Dec 24: 8:00 AM to 4:00 PM only. Dec 25: closed all day, and so is the restaurant. Emergencies only on Dec 25: 435-689-1406', out:'Before 10:00 AM', terms:'Non-refundable', at:'Twin Knolls Road, off North Fork Road, about 6,500 ft. The listing says Duck Creek Village; don’t navigate to that town', q:'Zion Ponderosa Ranch Resort, Orderville, UT'},
+  about:'A queen and two singles in the bedroom, a king in the living room, one bath, no kitchen, and a shared hot tub. Host Jacob is a Superhost, 4.85 from 274 reviews.', inn:'After 4:00 PM. We arrive about 8:15 PM. Late check-in is arranged: packet with the cabin door code in a box by the front door, one paper form to the desk the next day', desk:'Dec 24: 8:00 AM to 4:00 PM only. Dec 25: closed all day, and so is the restaurant. Emergencies only on Dec 25: 435-689-1406', out:'Before 10:00 AM', terms:'Non-refundable', at:'Twin Knolls Road, off North Fork Road, about 6,500 ft. The listing says Duck Creek Village; don’t navigate to that town', q:'Zion Ponderosa Ranch Resort, Orderville, UT'},
  {id:'stay-cannonville', when:'Sat Dec 26 to Mon Dec 28', name:'Cabin, 2 Queen Beds, Cannonville', total:'$260', kind:'two nights', code:'HM5F4E3AFY', via:'Airbnb', ph:'cannon', cap:'Highway 12 at Cannonville',
   about:'A studio cabin with two queen beds, one bath, no kitchen and an indoor fireplace. Hosts Fred and Katie Beesley are Superhosts.', inn:'After 3:00 PM', out:'Before 11:00 AM', terms:'Free cancellation until Dec 25, 3:00 PM', at:'35 Red Rock Drive, 26 to 30 minutes from the Bryce rim', q:'35 Red Rock Dr, Cannonville, UT'}
 ];
@@ -1295,7 +1306,7 @@ const CK = [
     ['sixt','Lakshmi’s SIXT (US327123310): backup only']]},
   {h:'Book and call today', due:'Wed Dec 23', items:[
     ['vret','Vaishu: book the Dec 28 return. DL 702 at 5:30 PM is the best fit'],
-    ['late','Call the resort (435-648-2700) before 4:00 PM on Dec 24 to arrange late or self check-in for about 8:15 PM on Christmas. Ask which end of North Fork Road is open'],
+    ['late','Ponderosa late check-in is arranged for about 8:15 PM on Christmas: packet with the cabin door code in a box by the front door, one form to the desk the next day, problems on 435-689-1406'],
     ['cord1','Hold Cordwood for 3, Fri Dec 25, 7:15 PM. Read the cancellation terms'],
     ['dog','Call Spotted Dog, 435-772-3244: table for 3 at about 6:15 PM on Christmas Day'],
     ['red','Call Red Rock Grill, 435-772-7760: any cancellation for 3 on Christmas evening?'],
@@ -1336,7 +1347,7 @@ ckRender();
 
 /* unverified */
 const UNV = [
-  'Answered Dec 23: the Ponderosa’s front desk is not staffed on Christmas night. It is open 8:00 AM to 4:00 PM on Dec 24 and closed all day on Dec 25, and so is the resort restaurant. Emergencies only on Dec 25: 435-689-1406. Our 8:15 PM check-in has to be arranged before 4:00 PM on Dec 24',
+  'Answered Dec 23: the Ponderosa’s front desk is not staffed on Christmas night. It is open 8:00 AM to 4:00 PM on Dec 24 and closed all day on Dec 25, and so is the resort restaurant. Emergencies only on Dec 25: 435-689-1406. Our 8:15 PM check-in is arranged: packet with the cabin door code in a box by the front door, one form to the desk the next day',
   'North Fork Road: Google routes around a closure on part of it. Ask the resort which way to come in',
   'Lakshmi’s flight numbers in both directions (the 5:10 PM departure is set; the 8:00 PM arrival is approximate)',
   'Vaishu’s Dec 28 return: not booked. Fares were read Dec 23 and rose about $114 in two days',
